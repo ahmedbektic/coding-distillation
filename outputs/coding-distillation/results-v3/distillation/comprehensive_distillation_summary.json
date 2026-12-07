@@ -1,0 +1,800 @@
+[
+  {
+    "key": "qwen25_qwen35_4b",
+    "teacher": "qwen25",
+    "teacher_name": "Qwen2.5 7B",
+    "student": "qwen35_4b",
+    "student_name": "Qwen3.5 4B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 0.7485874652862549,
+      "final_loss": 0.4369,
+      "loss_drop": 0.3117,
+      "train_duration_s": 1672.84,
+      "peak_vram_gb": 12.59
+    },
+    "export": {
+      "f16_size_gb": 7.846,
+      "models": {
+        "distill-qwen25-qwen35_4b:f16": {
+          "gguf": "results-v3/distillation/qwen25_qwen35_4b/gguf/distill-qwen25-qwen35_4b-f16.gguf",
+          "modelfile": "results-v3/distillation/qwen25_qwen35_4b/gguf/Modelfile.distill-qwen25-qwen35_4b-f16",
+          "size_gb": 7.846,
+          "tier": "Tier 2 (4B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-qwen25-qwen35-4b:q8_0": {
+          "gguf": "results-v3/distillation/qwen25_qwen35_4b/gguf/distill-qwen25-qwen35_4b-q8_0.gguf",
+          "modelfile": "results-v3/distillation/qwen25_qwen35_4b/gguf/Modelfile.distill-qwen25-qwen35_4b-q8_0",
+          "size_gb": 4.175,
+          "tier": "Tier 4 (2B Footprint)",
+          "type": "Hybrid (4B Distilled + Q8_0 Quantized)"
+        },
+        "distill-qwen25-qwen35-4b:q4_k_m": {
+          "gguf": "results-v3/distillation/qwen25_qwen35_4b/gguf/distill-qwen25-qwen35_4b-q4_k_m.gguf",
+          "modelfile": "results-v3/distillation/qwen25_qwen35_4b/gguf/Modelfile.distill-qwen25-qwen35_4b-q4_k_m",
+          "size_gb": 2.523,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (4B Distilled + Q4_K_M Quantized)"
+        }
+      }
+    }
+  },
+  {
+    "key": "qwen25_falcon3_3b",
+    "teacher": "qwen25",
+    "teacher_name": "Qwen2.5 7B",
+    "student": "falcon3_3b",
+    "student_name": "Falcon3 3B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 0.6796636581420898,
+      "final_loss": 0.4561,
+      "loss_drop": 0.2236,
+      "train_duration_s": 335.08,
+      "peak_vram_gb": 9.06
+    },
+    "export": {
+      "f16_size_gb": 6.017,
+      "models": {
+        "distill-qwen25-falcon3_3b:f16": {
+          "gguf": "results-v3/distillation/qwen25_falcon3_3b/gguf/distill-qwen25-falcon3_3b-f16.gguf",
+          "modelfile": "results-v3/distillation/qwen25_falcon3_3b/gguf/Modelfile.distill-qwen25-falcon3_3b-f16",
+          "size_gb": 6.017,
+          "tier": "Tier 3 (3B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-qwen25-falcon3-3b:q6_k": {
+          "gguf": "results-v3/distillation/qwen25_falcon3_3b/gguf/distill-qwen25-falcon3_3b-q6_k.gguf",
+          "modelfile": "results-v3/distillation/qwen25_falcon3_3b/gguf/Modelfile.distill-qwen25-falcon3_3b-q6_k",
+          "size_gb": 2.471,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (3B Distilled + Q6_K Quantized)"
+        }
+      }
+    }
+  },
+  {
+    "key": "qwen25_qwen3_1.7b",
+    "teacher": "qwen25",
+    "teacher_name": "Qwen2.5 7B",
+    "student": "qwen3_1.7b",
+    "student_name": "Qwen3 1.7B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 1.6083162307739258,
+      "final_loss": 0.7111,
+      "loss_drop": 0.8972,
+      "train_duration_s": 365.63,
+      "peak_vram_gb": 6.14
+    },
+    "export": {
+      "f16_size_gb": 3.211,
+      "models": {
+        "distill-qwen25-qwen3_1.7b:f16": {
+          "gguf": "results-v3/distillation/qwen25_qwen3_1.7b/gguf/distill-qwen25-qwen3_1.7b-f16.gguf",
+          "modelfile": "results-v3/distillation/qwen25_qwen3_1.7b/gguf/Modelfile.distill-qwen25-qwen3_1.7b-f16",
+          "size_gb": 3.211,
+          "tier": "Tier 4 (2B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      }
+    }
+  },
+  {
+    "key": "qwen25_falcon3_1b",
+    "teacher": "qwen25",
+    "teacher_name": "Qwen2.5 7B",
+    "student": "falcon3_1b",
+    "student_name": "Falcon3 1B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 0.8381073951721192,
+      "final_loss": 0.6314,
+      "loss_drop": 0.2067,
+      "train_duration_s": 205.84,
+      "peak_vram_gb": 5.95
+    },
+    "export": {
+      "f16_size_gb": 3.114,
+      "models": {
+        "distill-qwen25-falcon3_1b:f16": {
+          "gguf": "results-v3/distillation/qwen25_falcon3_1b/gguf/distill-qwen25-falcon3_1b-f16.gguf",
+          "modelfile": "results-v3/distillation/qwen25_falcon3_1b/gguf/Modelfile.distill-qwen25-falcon3_1b-f16",
+          "size_gb": 3.114,
+          "tier": "Tier 5 (1B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      }
+    }
+  },
+  {
+    "key": "qwencoder_qwen35_4b",
+    "teacher": "qwencoder",
+    "teacher_name": "Qwen2.5-Coder 7B",
+    "student": "qwen35_4b",
+    "student_name": "Qwen3.5 4B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 0.630604600906372,
+      "final_loss": 0.3631,
+      "loss_drop": 0.2675,
+      "train_duration_s": 7250.97,
+      "peak_vram_gb": 12.54
+    },
+    "export": {
+      "f16_size_gb": 7.846,
+      "models": {
+        "distill-qwencoder-qwen35_4b:f16": {
+          "gguf": "results-v3/distillation/qwencoder_qwen35_4b/gguf/distill-qwencoder-qwen35_4b-f16.gguf",
+          "modelfile": "results-v3/distillation/qwencoder_qwen35_4b/gguf/Modelfile.distill-qwencoder-qwen35_4b-f16",
+          "size_gb": 7.846,
+          "tier": "Tier 2 (4B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-qwencoder-qwen35-4b:q8_0": {
+          "gguf": "results-v3/distillation/qwencoder_qwen35_4b/gguf/distill-qwencoder-qwen35_4b-q8_0.gguf",
+          "modelfile": "results-v3/distillation/qwencoder_qwen35_4b/gguf/Modelfile.distill-qwencoder-qwen35_4b-q8_0",
+          "size_gb": 4.175,
+          "tier": "Tier 4 (2B Footprint)",
+          "type": "Hybrid (4B Distilled + Q8_0 Quantized)"
+        },
+        "distill-qwencoder-qwen35-4b:q4_k_m": {
+          "gguf": "results-v3/distillation/qwencoder_qwen35_4b/gguf/distill-qwencoder-qwen35_4b-q4_k_m.gguf",
+          "modelfile": "results-v3/distillation/qwencoder_qwen35_4b/gguf/Modelfile.distill-qwencoder-qwen35_4b-q4_k_m",
+          "size_gb": 2.523,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (4B Distilled + Q4_K_M Quantized)"
+        }
+      }
+    }
+  },
+  {
+    "key": "qwencoder_falcon3_3b",
+    "teacher": "qwencoder",
+    "teacher_name": "Qwen2.5-Coder 7B",
+    "student": "falcon3_3b",
+    "student_name": "Falcon3 3B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 0.5746101379394531,
+      "final_loss": 0.3713,
+      "loss_drop": 0.2033,
+      "train_duration_s": 359.69,
+      "peak_vram_gb": 8.97
+    },
+    "export": {
+      "f16_size_gb": 6.017,
+      "models": {
+        "distill-qwencoder-falcon3_3b:f16": {
+          "gguf": "results-v3/distillation/qwencoder_falcon3_3b/gguf/distill-qwencoder-falcon3_3b-f16.gguf",
+          "modelfile": "results-v3/distillation/qwencoder_falcon3_3b/gguf/Modelfile.distill-qwencoder-falcon3_3b-f16",
+          "size_gb": 6.017,
+          "tier": "Tier 3 (3B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-qwencoder-falcon3-3b:q6_k": {
+          "gguf": "results-v3/distillation/qwencoder_falcon3_3b/gguf/distill-qwencoder-falcon3_3b-q6_k.gguf",
+          "modelfile": "results-v3/distillation/qwencoder_falcon3_3b/gguf/Modelfile.distill-qwencoder-falcon3_3b-q6_k",
+          "size_gb": 2.471,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (3B Distilled + Q6_K Quantized)"
+        }
+      }
+    }
+  },
+  {
+    "key": "qwencoder_qwen3_1.7b",
+    "teacher": "qwencoder",
+    "teacher_name": "Qwen2.5-Coder 7B",
+    "student": "qwen3_1.7b",
+    "student_name": "Qwen3 1.7B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 1.2957374572753906,
+      "final_loss": 0.5874,
+      "loss_drop": 0.7083,
+      "train_duration_s": 336.73,
+      "peak_vram_gb": 6.16
+    },
+    "export": {
+      "f16_size_gb": 3.211,
+      "models": {
+        "distill-qwencoder-qwen3_1.7b:f16": {
+          "gguf": "results-v3/distillation/qwencoder_qwen3_1.7b/gguf/distill-qwencoder-qwen3_1.7b-f16.gguf",
+          "modelfile": "results-v3/distillation/qwencoder_qwen3_1.7b/gguf/Modelfile.distill-qwencoder-qwen3_1.7b-f16",
+          "size_gb": 3.211,
+          "tier": "Tier 4 (2B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      }
+    }
+  },
+  {
+    "key": "qwencoder_falcon3_1b",
+    "teacher": "qwencoder",
+    "teacher_name": "Qwen2.5-Coder 7B",
+    "student": "falcon3_1b",
+    "student_name": "Falcon3 1B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 0.6978963375091553,
+      "final_loss": 0.5294,
+      "loss_drop": 0.1685,
+      "train_duration_s": 229.22,
+      "peak_vram_gb": 5.86
+    },
+    "export": {
+      "f16_size_gb": 3.114,
+      "models": {
+        "distill-qwencoder-falcon3_1b:f16": {
+          "gguf": "results-v3/distillation/qwencoder_falcon3_1b/gguf/distill-qwencoder-falcon3_1b-f16.gguf",
+          "modelfile": "results-v3/distillation/qwencoder_falcon3_1b/gguf/Modelfile.distill-qwencoder-falcon3_1b-f16",
+          "size_gb": 3.114,
+          "tier": "Tier 5 (1B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      }
+    }
+  },
+  {
+    "key": "deepseek_qwen35_4b",
+    "teacher": "deepseek",
+    "teacher_name": "DeepSeek-Coder 6.7B",
+    "student": "qwen35_4b",
+    "student_name": "Qwen3.5 4B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 1.001171588897705,
+      "final_loss": 0.6485,
+      "loss_drop": 0.3527,
+      "train_duration_s": 7387.77,
+      "peak_vram_gb": 12.42
+    },
+    "export": {
+      "f16_size_gb": 7.846,
+      "models": {
+        "distill-deepseek-qwen35_4b:f16": {
+          "gguf": "results-v3/distillation/deepseek_qwen35_4b/gguf/distill-deepseek-qwen35_4b-f16.gguf",
+          "modelfile": "results-v3/distillation/deepseek_qwen35_4b/gguf/Modelfile.distill-deepseek-qwen35_4b-f16",
+          "size_gb": 7.846,
+          "tier": "Tier 2 (4B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-deepseek-qwen35-4b:q8_0": {
+          "gguf": "results-v3/distillation/deepseek_qwen35_4b/gguf/distill-deepseek-qwen35_4b-q8_0.gguf",
+          "modelfile": "results-v3/distillation/deepseek_qwen35_4b/gguf/Modelfile.distill-deepseek-qwen35_4b-q8_0",
+          "size_gb": 4.175,
+          "tier": "Tier 4 (2B Footprint)",
+          "type": "Hybrid (4B Distilled + Q8_0 Quantized)"
+        },
+        "distill-deepseek-qwen35-4b:q4_k_m": {
+          "gguf": "results-v3/distillation/deepseek_qwen35_4b/gguf/distill-deepseek-qwen35_4b-q4_k_m.gguf",
+          "modelfile": "results-v3/distillation/deepseek_qwen35_4b/gguf/Modelfile.distill-deepseek-qwen35_4b-q4_k_m",
+          "size_gb": 2.523,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (4B Distilled + Q4_K_M Quantized)"
+        }
+      }
+    }
+  },
+  {
+    "key": "deepseek_falcon3_3b",
+    "teacher": "deepseek",
+    "teacher_name": "DeepSeek-Coder 6.7B",
+    "student": "falcon3_3b",
+    "student_name": "Falcon3 3B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 0.9323216438293457,
+      "final_loss": 0.6545,
+      "loss_drop": 0.2778,
+      "train_duration_s": 290.91,
+      "peak_vram_gb": 8.89
+    },
+    "export": {
+      "f16_size_gb": 6.017,
+      "models": {
+        "distill-deepseek-falcon3_3b:f16": {
+          "gguf": "results-v3/distillation/deepseek_falcon3_3b/gguf/distill-deepseek-falcon3_3b-f16.gguf",
+          "modelfile": "results-v3/distillation/deepseek_falcon3_3b/gguf/Modelfile.distill-deepseek-falcon3_3b-f16",
+          "size_gb": 6.017,
+          "tier": "Tier 3 (3B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-deepseek-falcon3-3b:q6_k": {
+          "gguf": "results-v3/distillation/deepseek_falcon3_3b/gguf/distill-deepseek-falcon3_3b-q6_k.gguf",
+          "modelfile": "results-v3/distillation/deepseek_falcon3_3b/gguf/Modelfile.distill-deepseek-falcon3_3b-q6_k",
+          "size_gb": 2.471,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (3B Distilled + Q6_K Quantized)"
+        }
+      }
+    }
+  },
+  {
+    "key": "deepseek_qwen3_1.7b",
+    "teacher": "deepseek",
+    "teacher_name": "DeepSeek-Coder 6.7B",
+    "student": "qwen3_1.7b",
+    "student_name": "Qwen3 1.7B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 2.0133867263793945,
+      "final_loss": 0.9279,
+      "loss_drop": 1.0855,
+      "train_duration_s": 337.29,
+      "peak_vram_gb": 6.1
+    },
+    "export": {
+      "f16_size_gb": 3.211,
+      "models": {
+        "distill-deepseek-qwen3_1.7b:f16": {
+          "gguf": "results-v3/distillation/deepseek_qwen3_1.7b/gguf/distill-deepseek-qwen3_1.7b-f16.gguf",
+          "modelfile": "results-v3/distillation/deepseek_qwen3_1.7b/gguf/Modelfile.distill-deepseek-qwen3_1.7b-f16",
+          "size_gb": 3.211,
+          "tier": "Tier 4 (2B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      }
+    }
+  },
+  {
+    "key": "deepseek_falcon3_1b",
+    "teacher": "deepseek",
+    "teacher_name": "DeepSeek-Coder 6.7B",
+    "student": "falcon3_1b",
+    "student_name": "Falcon3 1B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 1.0359882354736327,
+      "final_loss": 0.7847,
+      "loss_drop": 0.2513,
+      "train_duration_s": 207.47,
+      "peak_vram_gb": 5.79
+    },
+    "export": {
+      "f16_size_gb": 3.114,
+      "models": {
+        "distill-deepseek-falcon3_1b:f16": {
+          "gguf": "results-v3/distillation/deepseek_falcon3_1b/gguf/distill-deepseek-falcon3_1b-f16.gguf",
+          "modelfile": "results-v3/distillation/deepseek_falcon3_1b/gguf/Modelfile.distill-deepseek-falcon3_1b-f16",
+          "size_gb": 3.114,
+          "tier": "Tier 5 (1B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      }
+    }
+  },
+  {
+    "key": "codegemma_qwen35_4b",
+    "teacher": "codegemma",
+    "teacher_name": "CodeGemma 7B",
+    "student": "qwen35_4b",
+    "student_name": "Qwen3.5 4B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 0.6901074886322022,
+      "final_loss": 0.35,
+      "loss_drop": 0.3401,
+      "train_duration_s": 3971.22,
+      "peak_vram_gb": 12.21
+    },
+    "export": {
+      "f16_size_gb": 7.846,
+      "models": {
+        "distill-codegemma-qwen35_4b:f16": {
+          "gguf": "results-v3/distillation/codegemma_qwen35_4b/gguf/distill-codegemma-qwen35_4b-f16.gguf",
+          "modelfile": "results-v3/distillation/codegemma_qwen35_4b/gguf/Modelfile.distill-codegemma-qwen35_4b-f16",
+          "size_gb": 7.846,
+          "tier": "Tier 2 (4B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-codegemma-qwen35-4b:q8_0": {
+          "gguf": "results-v3/distillation/codegemma_qwen35_4b/gguf/distill-codegemma-qwen35_4b-q8_0.gguf",
+          "modelfile": "results-v3/distillation/codegemma_qwen35_4b/gguf/Modelfile.distill-codegemma-qwen35_4b-q8_0",
+          "size_gb": 4.175,
+          "tier": "Tier 4 (2B Footprint)",
+          "type": "Hybrid (4B Distilled + Q8_0 Quantized)"
+        },
+        "distill-codegemma-qwen35-4b:q4_k_m": {
+          "gguf": "results-v3/distillation/codegemma_qwen35_4b/gguf/distill-codegemma-qwen35_4b-q4_k_m.gguf",
+          "modelfile": "results-v3/distillation/codegemma_qwen35_4b/gguf/Modelfile.distill-codegemma-qwen35_4b-q4_k_m",
+          "size_gb": 2.523,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (4B Distilled + Q4_K_M Quantized)"
+        }
+      }
+    }
+  },
+  {
+    "key": "codegemma_falcon3_3b",
+    "teacher": "codegemma",
+    "teacher_name": "CodeGemma 7B",
+    "student": "falcon3_3b",
+    "student_name": "Falcon3 3B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 0.6644776344299317,
+      "final_loss": 0.3829,
+      "loss_drop": 0.2816,
+      "train_duration_s": 351.84,
+      "peak_vram_gb": 8.78
+    },
+    "export": {
+      "f16_size_gb": 6.017,
+      "models": {
+        "distill-codegemma-falcon3_3b:f16": {
+          "gguf": "results-v3/distillation/codegemma_falcon3_3b/gguf/distill-codegemma-falcon3_3b-f16.gguf",
+          "modelfile": "results-v3/distillation/codegemma_falcon3_3b/gguf/Modelfile.distill-codegemma-falcon3_3b-f16",
+          "size_gb": 6.017,
+          "tier": "Tier 3 (3B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-codegemma-falcon3-3b:q6_k": {
+          "gguf": "results-v3/distillation/codegemma_falcon3_3b/gguf/distill-codegemma-falcon3_3b-q6_k.gguf",
+          "modelfile": "results-v3/distillation/codegemma_falcon3_3b/gguf/Modelfile.distill-codegemma-falcon3_3b-q6_k",
+          "size_gb": 2.471,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (3B Distilled + Q6_K Quantized)"
+        }
+      }
+    }
+  },
+  {
+    "key": "codegemma_qwen3_1.7b",
+    "teacher": "codegemma",
+    "teacher_name": "CodeGemma 7B",
+    "student": "qwen3_1.7b",
+    "student_name": "Qwen3 1.7B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 1.4048819541931152,
+      "final_loss": 0.5605,
+      "loss_drop": 0.8444,
+      "train_duration_s": 342.35,
+      "peak_vram_gb": 5.97
+    },
+    "export": {
+      "f16_size_gb": 3.211,
+      "models": {
+        "distill-codegemma-qwen3_1.7b:f16": {
+          "gguf": "results-v3/distillation/codegemma_qwen3_1.7b/gguf/distill-codegemma-qwen3_1.7b-f16.gguf",
+          "modelfile": "results-v3/distillation/codegemma_qwen3_1.7b/gguf/Modelfile.distill-codegemma-qwen3_1.7b-f16",
+          "size_gb": 3.211,
+          "tier": "Tier 4 (2B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      }
+    }
+  },
+  {
+    "key": "codegemma_falcon3_1b",
+    "teacher": "codegemma",
+    "teacher_name": "CodeGemma 7B",
+    "student": "falcon3_1b",
+    "student_name": "Falcon3 1B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 0.7057792663574218,
+      "final_loss": 0.4843,
+      "loss_drop": 0.2215,
+      "train_duration_s": 247.5,
+      "peak_vram_gb": 5.68
+    },
+    "export": {
+      "f16_size_gb": 3.114,
+      "models": {
+        "distill-codegemma-falcon3_1b:f16": {
+          "gguf": "results-v3/distillation/codegemma_falcon3_1b/gguf/distill-codegemma-falcon3_1b-f16.gguf",
+          "modelfile": "results-v3/distillation/codegemma_falcon3_1b/gguf/Modelfile.distill-codegemma-falcon3_1b-f16",
+          "size_gb": 3.114,
+          "tier": "Tier 5 (1B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      }
+    }
+  },
+  {
+    "key": "mistral_qwen35_4b",
+    "teacher": "mistral",
+    "teacher_name": "Mistral 7B v0.3",
+    "student": "qwen35_4b",
+    "student_name": "Qwen3.5 4B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 0.8318638801574707,
+      "final_loss": 0.4949,
+      "loss_drop": 0.337,
+      "train_duration_s": 1513.31,
+      "peak_vram_gb": 12.08
+    },
+    "export": {
+      "f16_size_gb": 7.846,
+      "models": {
+        "distill-mistral-qwen35_4b:f16": {
+          "gguf": "results-v3/distillation/mistral_qwen35_4b/gguf/distill-mistral-qwen35_4b-f16.gguf",
+          "modelfile": "results-v3/distillation/mistral_qwen35_4b/gguf/Modelfile.distill-mistral-qwen35_4b-f16",
+          "size_gb": 7.846,
+          "tier": "Tier 2 (4B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-mistral-qwen35-4b:q8_0": {
+          "gguf": "results-v3/distillation/mistral_qwen35_4b/gguf/distill-mistral-qwen35_4b-q8_0.gguf",
+          "modelfile": "results-v3/distillation/mistral_qwen35_4b/gguf/Modelfile.distill-mistral-qwen35_4b-q8_0",
+          "size_gb": 4.175,
+          "tier": "Tier 4 (2B Footprint)",
+          "type": "Hybrid (4B Distilled + Q8_0 Quantized)"
+        },
+        "distill-mistral-qwen35-4b:q4_k_m": {
+          "gguf": "results-v3/distillation/mistral_qwen35_4b/gguf/distill-mistral-qwen35_4b-q4_k_m.gguf",
+          "modelfile": "results-v3/distillation/mistral_qwen35_4b/gguf/Modelfile.distill-mistral-qwen35_4b-q4_k_m",
+          "size_gb": 2.523,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (4B Distilled + Q4_K_M Quantized)"
+        }
+      }
+    }
+  },
+  {
+    "key": "mistral_falcon3_3b",
+    "teacher": "mistral",
+    "teacher_name": "Mistral 7B v0.3",
+    "student": "falcon3_3b",
+    "student_name": "Falcon3 3B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 0.7949828147888184,
+      "final_loss": 0.521,
+      "loss_drop": 0.274,
+      "train_duration_s": 270.79,
+      "peak_vram_gb": 8.69
+    },
+    "export": {
+      "f16_size_gb": 6.017,
+      "models": {
+        "distill-mistral-falcon3_3b:f16": {
+          "gguf": "results-v3/distillation/mistral_falcon3_3b/gguf/distill-mistral-falcon3_3b-f16.gguf",
+          "modelfile": "results-v3/distillation/mistral_falcon3_3b/gguf/Modelfile.distill-mistral-falcon3_3b-f16",
+          "size_gb": 6.017,
+          "tier": "Tier 3 (3B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-mistral-falcon3-3b:q6_k": {
+          "gguf": "results-v3/distillation/mistral_falcon3_3b/gguf/distill-mistral-falcon3_3b-q6_k.gguf",
+          "modelfile": "results-v3/distillation/mistral_falcon3_3b/gguf/Modelfile.distill-mistral-falcon3_3b-q6_k",
+          "size_gb": 2.471,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (3B Distilled + Q6_K Quantized)"
+        }
+      }
+    }
+  },
+  {
+    "key": "mistral_qwen3_1.7b",
+    "teacher": "mistral",
+    "teacher_name": "Mistral 7B v0.3",
+    "student": "qwen3_1.7b",
+    "student_name": "Qwen3 1.7B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 1.6538814544677733,
+      "final_loss": 0.7492,
+      "loss_drop": 0.9047,
+      "train_duration_s": 334.65,
+      "peak_vram_gb": 5.86
+    },
+    "export": {
+      "f16_size_gb": 3.211,
+      "models": {
+        "distill-mistral-qwen3_1.7b:f16": {
+          "gguf": "results-v3/distillation/mistral_qwen3_1.7b/gguf/distill-mistral-qwen3_1.7b-f16.gguf",
+          "modelfile": "results-v3/distillation/mistral_qwen3_1.7b/gguf/Modelfile.distill-mistral-qwen3_1.7b-f16",
+          "size_gb": 3.211,
+          "tier": "Tier 4 (2B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      }
+    }
+  },
+  {
+    "key": "mistral_falcon3_1b",
+    "teacher": "mistral",
+    "teacher_name": "Mistral 7B v0.3",
+    "student": "falcon3_1b",
+    "student_name": "Falcon3 1B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 0.8942258834838868,
+      "final_loss": 0.6434,
+      "loss_drop": 0.2508,
+      "train_duration_s": 196.26,
+      "peak_vram_gb": 5.59
+    },
+    "export": {
+      "f16_size_gb": 3.114,
+      "models": {
+        "distill-mistral-falcon3_1b:f16": {
+          "gguf": "results-v3/distillation/mistral_falcon3_1b/gguf/distill-mistral-falcon3_1b-f16.gguf",
+          "modelfile": "results-v3/distillation/mistral_falcon3_1b/gguf/Modelfile.distill-mistral-falcon3_1b-f16",
+          "size_gb": 3.114,
+          "tier": "Tier 5 (1B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      }
+    }
+  },
+  {
+    "key": "codellama_qwen35_4b",
+    "teacher": "codellama",
+    "teacher_name": "CodeLlama 7B",
+    "student": "qwen35_4b",
+    "student_name": "Qwen3.5 4B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 0.7601871013641357,
+      "final_loss": 0.41,
+      "loss_drop": 0.3502,
+      "train_duration_s": 1292.95,
+      "peak_vram_gb": 12.63
+    },
+    "export": {
+      "f16_size_gb": 7.846,
+      "models": {
+        "distill-codellama-qwen35_4b:f16": {
+          "gguf": "results-v3/distillation/codellama_qwen35_4b/gguf/distill-codellama-qwen35_4b-f16.gguf",
+          "modelfile": "results-v3/distillation/codellama_qwen35_4b/gguf/Modelfile.distill-codellama-qwen35_4b-f16",
+          "size_gb": 7.846,
+          "tier": "Tier 2 (4B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-codellama-qwen35-4b:q8_0": {
+          "gguf": "results-v3/distillation/codellama_qwen35_4b/gguf/distill-codellama-qwen35_4b-q8_0.gguf",
+          "modelfile": "results-v3/distillation/codellama_qwen35_4b/gguf/Modelfile.distill-codellama-qwen35_4b-q8_0",
+          "size_gb": 4.175,
+          "tier": "Tier 4 (2B Footprint)",
+          "type": "Hybrid (4B Distilled + Q8_0 Quantized)"
+        },
+        "distill-codellama-qwen35-4b:q4_k_m": {
+          "gguf": "results-v3/distillation/codellama_qwen35_4b/gguf/distill-codellama-qwen35_4b-q4_k_m.gguf",
+          "modelfile": "results-v3/distillation/codellama_qwen35_4b/gguf/Modelfile.distill-codellama-qwen35_4b-q4_k_m",
+          "size_gb": 2.523,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (4B Distilled + Q4_K_M Quantized)"
+        }
+      }
+    }
+  },
+  {
+    "key": "codellama_falcon3_3b",
+    "teacher": "codellama",
+    "teacher_name": "CodeLlama 7B",
+    "student": "falcon3_3b",
+    "student_name": "Falcon3 3B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 0.868553638458252,
+      "final_loss": 0.4829,
+      "loss_drop": 0.3857,
+      "train_duration_s": 270.13,
+      "peak_vram_gb": 9.01
+    },
+    "export": {
+      "f16_size_gb": 6.017,
+      "models": {
+        "distill-codellama-falcon3_3b:f16": {
+          "gguf": "results-v3/distillation/codellama_falcon3_3b/gguf/distill-codellama-falcon3_3b-f16.gguf",
+          "modelfile": "results-v3/distillation/codellama_falcon3_3b/gguf/Modelfile.distill-codellama-falcon3_3b-f16",
+          "size_gb": 6.017,
+          "tier": "Tier 3 (3B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-codellama-falcon3-3b:q6_k": {
+          "gguf": "results-v3/distillation/codellama_falcon3_3b/gguf/distill-codellama-falcon3_3b-q6_k.gguf",
+          "modelfile": "results-v3/distillation/codellama_falcon3_3b/gguf/Modelfile.distill-codellama-falcon3_3b-q6_k",
+          "size_gb": 2.471,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (3B Distilled + Q6_K Quantized)"
+        }
+      }
+    }
+  },
+  {
+    "key": "codellama_qwen3_1.7b",
+    "teacher": "codellama",
+    "teacher_name": "CodeLlama 7B",
+    "student": "qwen3_1.7b",
+    "student_name": "Qwen3 1.7B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 1.6496770858764649,
+      "final_loss": 0.6504,
+      "loss_drop": 0.9993,
+      "train_duration_s": 336.42,
+      "peak_vram_gb": 6.23
+    },
+    "export": {
+      "f16_size_gb": 3.211,
+      "models": {
+        "distill-codellama-qwen3_1.7b:f16": {
+          "gguf": "results-v3/distillation/codellama_qwen3_1.7b/gguf/distill-codellama-qwen3_1.7b-f16.gguf",
+          "modelfile": "results-v3/distillation/codellama_qwen3_1.7b/gguf/Modelfile.distill-codellama-qwen3_1.7b-f16",
+          "size_gb": 3.211,
+          "tier": "Tier 4 (2B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      }
+    }
+  },
+  {
+    "key": "codellama_falcon3_1b",
+    "teacher": "codellama",
+    "teacher_name": "CodeLlama 7B",
+    "student": "falcon3_1b",
+    "student_name": "Falcon3 1B",
+    "training": {
+      "epochs": 2,
+      "steps": 68,
+      "init_loss": 0.9097299575805664,
+      "final_loss": 0.583,
+      "loss_drop": 0.3267,
+      "train_duration_s": 195.77,
+      "peak_vram_gb": 5.9
+    },
+    "export": {
+      "f16_size_gb": 3.114,
+      "models": {
+        "distill-codellama-falcon3_1b:f16": {
+          "gguf": "results-v3/distillation/codellama_falcon3_1b/gguf/distill-codellama-falcon3_1b-f16.gguf",
+          "modelfile": "results-v3/distillation/codellama_falcon3_1b/gguf/Modelfile.distill-codellama-falcon3_1b-f16",
+          "size_gb": 3.114,
+          "tier": "Tier 5 (1B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      }
+    }
+  }
+]

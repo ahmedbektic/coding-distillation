@@ -1,0 +1,3758 @@
+{
+  "qwen25_qwen35_4b": {
+    "teacher": "qwen25",
+    "student": "qwen35_4b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-qwen25-qwen35_4b:f16": true,
+      "distill-qwen25-qwen35-4b:q8_0": true,
+      "distill-qwen25-qwen35-4b:q4_k_m": true
+    },
+    "train_report": {
+      "teacher": "qwen25",
+      "student": "qwen35_4b",
+      "model_id": "Qwen/Qwen3.5-4B",
+      "data_path": "data-v3/distillation/unanimous_270/qwen25_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 419,
+        "max_tokens": 1484,
+        "avg_tokens": 623.7
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.4369,
+      "train_duration_seconds": 1672.84,
+      "total_duration_seconds": 1680.86,
+      "peak_vram_gb": 12.59,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 0.7485874652862549,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 0.5917074680328369,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.4907257556915283,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.43859028816223145,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.4065439701080322,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.4401857376098633,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.38089866638183595,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.3760814905166626,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.37300996780395507,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.3619924783706665,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.37102980613708497,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.3768122911453247,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.36410861015319823,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 1696.59,
+    "export_report": {
+      "teacher": "qwen25",
+      "student": "qwen35_4b",
+      "models": {
+        "distill-qwen25-qwen35_4b:f16": {
+          "gguf": "results-v3/distillation/qwen25_qwen35_4b/gguf/distill-qwen25-qwen35_4b-f16.gguf",
+          "modelfile": "results-v3/distillation/qwen25_qwen35_4b/gguf/Modelfile.distill-qwen25-qwen35_4b-f16",
+          "size_gb": 7.846,
+          "tier": "Tier 2 (4B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-qwen25-qwen35-4b:q8_0": {
+          "gguf": "results-v3/distillation/qwen25_qwen35_4b/gguf/distill-qwen25-qwen35_4b-q8_0.gguf",
+          "modelfile": "results-v3/distillation/qwen25_qwen35_4b/gguf/Modelfile.distill-qwen25-qwen35_4b-q8_0",
+          "size_gb": 4.175,
+          "tier": "Tier 4 (2B Footprint)",
+          "type": "Hybrid (4B Distilled + Q8_0 Quantized)"
+        },
+        "distill-qwen25-qwen35-4b:q4_k_m": {
+          "gguf": "results-v3/distillation/qwen25_qwen35_4b/gguf/distill-qwen25-qwen35_4b-q4_k_m.gguf",
+          "modelfile": "results-v3/distillation/qwen25_qwen35_4b/gguf/Modelfile.distill-qwen25-qwen35_4b-q4_k_m",
+          "size_gb": 2.523,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (4B Distilled + Q4_K_M Quantized)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/qwen25_qwen35_4b/merged_16bit",
+        "merge_seconds": 67.6,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 7.853
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/qwen25_qwen35_4b/gguf/distill-qwen25-qwen35_4b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 7.846,
+        "seconds": 105.08
+      },
+      "q8_0": {
+        "gguf_path": "results-v3/distillation/qwen25_qwen35_4b/gguf/distill-qwen25-qwen35_4b-q8_0.gguf",
+        "quant_type": "Q8_0",
+        "size_gb": 4.175,
+        "seconds": 86.71
+      },
+      "q4_k_m": {
+        "gguf_path": "results-v3/distillation/qwen25_qwen35_4b/gguf/distill-qwen25-qwen35_4b-q4_k_m.gguf",
+        "quant_type": "Q4_K_M",
+        "size_gb": 2.523,
+        "seconds": 153.51
+      },
+      "total_export_seconds": 413.28
+    },
+    "export_wall_seconds": 421.81
+  },
+  "qwen25_falcon3_3b": {
+    "teacher": "qwen25",
+    "student": "falcon3_3b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-qwen25-falcon3_3b:f16": true,
+      "distill-qwen25-falcon3-3b:q6_k": true
+    },
+    "train_report": {
+      "teacher": "qwen25",
+      "student": "falcon3_3b",
+      "model_id": "tiiuae/Falcon3-3B-Instruct",
+      "data_path": "data-v3/distillation/unanimous_270/qwen25_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 446,
+        "max_tokens": 1671,
+        "avg_tokens": 670.2
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.4561,
+      "train_duration_seconds": 335.08,
+      "total_duration_seconds": 345.56,
+      "peak_vram_gb": 9.06,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 0.6796636581420898,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 0.6070613861083984,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.5427102088928223,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.47315444946289065,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.4276618957519531,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.4640954971313477,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.40290470123291017,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.4041585445404053,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.39632909297943114,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.38454768657684324,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.3999173164367676,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.3967763662338257,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.3852640390396118,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 356.25,
+    "export_report": {
+      "teacher": "qwen25",
+      "student": "falcon3_3b",
+      "models": {
+        "distill-qwen25-falcon3_3b:f16": {
+          "gguf": "results-v3/distillation/qwen25_falcon3_3b/gguf/distill-qwen25-falcon3_3b-f16.gguf",
+          "modelfile": "results-v3/distillation/qwen25_falcon3_3b/gguf/Modelfile.distill-qwen25-falcon3_3b-f16",
+          "size_gb": 6.017,
+          "tier": "Tier 3 (3B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-qwen25-falcon3-3b:q6_k": {
+          "gguf": "results-v3/distillation/qwen25_falcon3_3b/gguf/distill-qwen25-falcon3_3b-q6_k.gguf",
+          "modelfile": "results-v3/distillation/qwen25_falcon3_3b/gguf/Modelfile.distill-qwen25-falcon3_3b-q6_k",
+          "size_gb": 2.471,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (3B Distilled + Q6_K Quantized)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/qwen25_falcon3_3b/merged_16bit",
+        "merge_seconds": 60.76,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 6.021
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/qwen25_falcon3_3b/gguf/distill-qwen25-falcon3_3b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 6.017,
+        "seconds": 79.58
+      },
+      "q6_k": {
+        "gguf_path": "results-v3/distillation/qwen25_falcon3_3b/gguf/distill-qwen25-falcon3_3b-q6_k.gguf",
+        "quant_type": "Q6_K",
+        "size_gb": 2.471,
+        "seconds": 86.06
+      },
+      "total_export_seconds": 226.66
+    },
+    "export_wall_seconds": 234.15
+  },
+  "qwen25_qwen3_1.7b": {
+    "teacher": "qwen25",
+    "student": "qwen3_1.7b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-qwen25-qwen3_1.7b:f16": true
+    },
+    "train_report": {
+      "teacher": "qwen25",
+      "student": "qwen3_1.7b",
+      "model_id": "Qwen/Qwen3-1.7B",
+      "data_path": "data-v3/distillation/unanimous_270/qwen25_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 401,
+        "max_tokens": 1439,
+        "avg_tokens": 600.2
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.7111,
+      "train_duration_seconds": 365.63,
+      "total_duration_seconds": 372.88,
+      "peak_vram_gb": 6.14,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 1.6083162307739258,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 1.0647896766662597,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.8300956726074219,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.7169947147369384,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.6664608478546142,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.6550174713134765,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.567304277420044,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.5637704849243164,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.5303610801696778,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.5329243183135987,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.5442419528961182,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.5359019756317138,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.5257969856262207,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 382.71,
+    "export_report": {
+      "teacher": "qwen25",
+      "student": "qwen3_1.7b",
+      "models": {
+        "distill-qwen25-qwen3_1.7b:f16": {
+          "gguf": "results-v3/distillation/qwen25_qwen3_1.7b/gguf/distill-qwen25-qwen3_1.7b-f16.gguf",
+          "modelfile": "results-v3/distillation/qwen25_qwen3_1.7b/gguf/Modelfile.distill-qwen25-qwen3_1.7b-f16",
+          "size_gb": 3.211,
+          "tier": "Tier 4 (2B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/qwen25_qwen3_1.7b/merged_16bit",
+        "merge_seconds": 31.21,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 3.215
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/qwen25_qwen3_1.7b/gguf/distill-qwen25-qwen3_1.7b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 3.211,
+        "seconds": 45.46
+      },
+      "total_export_seconds": 76.84
+    },
+    "export_wall_seconds": 83.38
+  },
+  "qwencoder_qwen35_4b": {
+    "teacher": "qwencoder",
+    "student": "qwen35_4b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-qwencoder-qwen35_4b:f16": true,
+      "distill-qwencoder-qwen35-4b:q8_0": true,
+      "distill-qwencoder-qwen35-4b:q4_k_m": true
+    },
+    "train_report": {
+      "teacher": "qwencoder",
+      "student": "qwen35_4b",
+      "model_id": "Qwen/Qwen3.5-4B",
+      "data_path": "data-v3/distillation/unanimous_270/qwencoder_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 425,
+        "max_tokens": 1466,
+        "avg_tokens": 703.5
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.3631,
+      "train_duration_seconds": 7250.97,
+      "total_duration_seconds": 7259.72,
+      "peak_vram_gb": 12.54,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 0.630604600906372,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 0.493770694732666,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.39737107753753664,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.3642158031463623,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.35963990688323977,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.3454993963241577,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.3317772626876831,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.30408775806427,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.3062709331512451,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.31209211349487304,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.31792709827423093,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.30214529037475585,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.30830078125,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 7427.6,
+    "export_report": {
+      "teacher": "qwencoder",
+      "student": "qwen35_4b",
+      "models": {
+        "distill-qwencoder-qwen35_4b:f16": {
+          "gguf": "results-v3/distillation/qwencoder_qwen35_4b/gguf/distill-qwencoder-qwen35_4b-f16.gguf",
+          "modelfile": "results-v3/distillation/qwencoder_qwen35_4b/gguf/Modelfile.distill-qwencoder-qwen35_4b-f16",
+          "size_gb": 7.846,
+          "tier": "Tier 2 (4B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-qwencoder-qwen35-4b:q8_0": {
+          "gguf": "results-v3/distillation/qwencoder_qwen35_4b/gguf/distill-qwencoder-qwen35_4b-q8_0.gguf",
+          "modelfile": "results-v3/distillation/qwencoder_qwen35_4b/gguf/Modelfile.distill-qwencoder-qwen35_4b-q8_0",
+          "size_gb": 4.175,
+          "tier": "Tier 4 (2B Footprint)",
+          "type": "Hybrid (4B Distilled + Q8_0 Quantized)"
+        },
+        "distill-qwencoder-qwen35-4b:q4_k_m": {
+          "gguf": "results-v3/distillation/qwencoder_qwen35_4b/gguf/distill-qwencoder-qwen35_4b-q4_k_m.gguf",
+          "modelfile": "results-v3/distillation/qwencoder_qwen35_4b/gguf/Modelfile.distill-qwencoder-qwen35_4b-q4_k_m",
+          "size_gb": 2.523,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (4B Distilled + Q4_K_M Quantized)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/qwencoder_qwen35_4b/merged_16bit",
+        "merge_seconds": 69.58,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 7.853
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/qwencoder_qwen35_4b/gguf/distill-qwencoder-qwen35_4b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 7.846,
+        "seconds": 113.85
+      },
+      "q8_0": {
+        "gguf_path": "results-v3/distillation/qwencoder_qwen35_4b/gguf/distill-qwencoder-qwen35_4b-q8_0.gguf",
+        "quant_type": "Q8_0",
+        "size_gb": 4.175,
+        "seconds": 99.63
+      },
+      "q4_k_m": {
+        "gguf_path": "results-v3/distillation/qwencoder_qwen35_4b/gguf/distill-qwencoder-qwen35_4b-q4_k_m.gguf",
+        "quant_type": "Q4_K_M",
+        "size_gb": 2.523,
+        "seconds": 145.94
+      },
+      "total_export_seconds": 429.36
+    },
+    "export_wall_seconds": 449.03
+  },
+  "qwencoder_falcon3_3b": {
+    "teacher": "qwencoder",
+    "student": "falcon3_3b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-qwencoder-falcon3_3b:f16": true,
+      "distill-qwencoder-falcon3-3b:q6_k": true
+    },
+    "train_report": {
+      "teacher": "qwencoder",
+      "student": "falcon3_3b",
+      "model_id": "tiiuae/Falcon3-3B-Instruct",
+      "data_path": "data-v3/distillation/unanimous_270/qwencoder_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 452,
+        "max_tokens": 1616,
+        "avg_tokens": 760.1
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.3713,
+      "train_duration_seconds": 359.69,
+      "total_duration_seconds": 369.5,
+      "peak_vram_gb": 8.97,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 0.5746101379394531,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 0.5126872062683105,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.4322981834411621,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.38994932174682617,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.364332914352417,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.35559465885162356,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.33050386905670165,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.32366869449615476,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.32125377655029297,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.31577918529510496,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.3299411296844482,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.3112363576889038,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.3158395290374756,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 389.83,
+    "export_report": {
+      "teacher": "qwencoder",
+      "student": "falcon3_3b",
+      "models": {
+        "distill-qwencoder-falcon3_3b:f16": {
+          "gguf": "results-v3/distillation/qwencoder_falcon3_3b/gguf/distill-qwencoder-falcon3_3b-f16.gguf",
+          "modelfile": "results-v3/distillation/qwencoder_falcon3_3b/gguf/Modelfile.distill-qwencoder-falcon3_3b-f16",
+          "size_gb": 6.017,
+          "tier": "Tier 3 (3B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-qwencoder-falcon3-3b:q6_k": {
+          "gguf": "results-v3/distillation/qwencoder_falcon3_3b/gguf/distill-qwencoder-falcon3_3b-q6_k.gguf",
+          "modelfile": "results-v3/distillation/qwencoder_falcon3_3b/gguf/Modelfile.distill-qwencoder-falcon3_3b-q6_k",
+          "size_gb": 2.471,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (3B Distilled + Q6_K Quantized)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/qwencoder_falcon3_3b/merged_16bit",
+        "merge_seconds": 60.65,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 6.021
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/qwencoder_falcon3_3b/gguf/distill-qwencoder-falcon3_3b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 6.017,
+        "seconds": 75.47
+      },
+      "q6_k": {
+        "gguf_path": "results-v3/distillation/qwencoder_falcon3_3b/gguf/distill-qwencoder-falcon3_3b-q6_k.gguf",
+        "quant_type": "Q6_K",
+        "size_gb": 2.471,
+        "seconds": 85.77
+      },
+      "total_export_seconds": 222.16
+    },
+    "export_wall_seconds": 235.54
+  },
+  "qwencoder_qwen3_1.7b": {
+    "teacher": "qwencoder",
+    "student": "qwen3_1.7b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-qwencoder-qwen3_1.7b:f16": true
+    },
+    "train_report": {
+      "teacher": "qwencoder",
+      "student": "qwen3_1.7b",
+      "model_id": "Qwen/Qwen3-1.7B",
+      "data_path": "data-v3/distillation/unanimous_270/qwencoder_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 408,
+        "max_tokens": 1442,
+        "avg_tokens": 681.9
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.5874,
+      "train_duration_seconds": 336.73,
+      "total_duration_seconds": 342.8,
+      "peak_vram_gb": 6.16,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 1.2957374572753906,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 0.8871892929077149,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.6808444023132324,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.6059664249420166,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.5609072208404541,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.5206027030944824,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.4843857765197754,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.4642355918884277,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.4557356834411621,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.44995617866516113,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.4637768745422363,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.433685827255249,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.4445003032684326,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 361.84,
+    "export_report": {
+      "teacher": "qwencoder",
+      "student": "qwen3_1.7b",
+      "models": {
+        "distill-qwencoder-qwen3_1.7b:f16": {
+          "gguf": "results-v3/distillation/qwencoder_qwen3_1.7b/gguf/distill-qwencoder-qwen3_1.7b-f16.gguf",
+          "modelfile": "results-v3/distillation/qwencoder_qwen3_1.7b/gguf/Modelfile.distill-qwencoder-qwen3_1.7b-f16",
+          "size_gb": 3.211,
+          "tier": "Tier 4 (2B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/qwencoder_qwen3_1.7b/merged_16bit",
+        "merge_seconds": 30.13,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 3.215
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/qwencoder_qwen3_1.7b/gguf/distill-qwencoder-qwen3_1.7b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 3.211,
+        "seconds": 43.99
+      },
+      "total_export_seconds": 74.31
+    },
+    "export_wall_seconds": 82.91
+  },
+  "qwencoder_falcon3_1b": {
+    "teacher": "qwencoder",
+    "student": "falcon3_1b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-qwencoder-falcon3_1b:f16": true
+    },
+    "train_report": {
+      "teacher": "qwencoder",
+      "student": "falcon3_1b",
+      "model_id": "tiiuae/Falcon3-1B-Instruct",
+      "data_path": "data-v3/distillation/unanimous_270/qwencoder_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 452,
+        "max_tokens": 1616,
+        "avg_tokens": 760.1
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.5294,
+      "train_duration_seconds": 229.22,
+      "total_duration_seconds": 236.06,
+      "peak_vram_gb": 5.86,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 0.6978963375091553,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 0.6566889762878418,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.6143625736236572,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.5659272193908691,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.5390994071960449,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.5252522468566895,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.4896350383758545,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.48697867393493655,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.4830353260040283,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.47586669921875,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.4929201602935791,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.45984840393066406,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.46051645278930664,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 251.94,
+    "export_report": {
+      "teacher": "qwencoder",
+      "student": "falcon3_1b",
+      "models": {
+        "distill-qwencoder-falcon3_1b:f16": {
+          "gguf": "results-v3/distillation/qwencoder_falcon3_1b/gguf/distill-qwencoder-falcon3_1b-f16.gguf",
+          "modelfile": "results-v3/distillation/qwencoder_falcon3_1b/gguf/Modelfile.distill-qwencoder-falcon3_1b-f16",
+          "size_gb": 3.114,
+          "tier": "Tier 5 (1B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/qwencoder_falcon3_1b/merged_16bit",
+        "merge_seconds": 34.6,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 3.119
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/qwencoder_falcon3_1b/gguf/distill-qwencoder-falcon3_1b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 3.114,
+        "seconds": 43.52
+      },
+      "total_export_seconds": 78.3
+    },
+    "export_wall_seconds": 87.96
+  },
+  "deepseek_qwen35_4b": {
+    "teacher": "deepseek",
+    "student": "qwen35_4b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-deepseek-qwen35_4b:f16": true,
+      "distill-deepseek-qwen35-4b:q8_0": true,
+      "distill-deepseek-qwen35-4b:q4_k_m": true
+    },
+    "train_report": {
+      "teacher": "deepseek",
+      "student": "qwen35_4b",
+      "model_id": "Qwen/Qwen3.5-4B",
+      "data_path": "data-v3/distillation/unanimous_270/deepseek_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 452,
+        "max_tokens": 1429,
+        "avg_tokens": 688.5
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.6485,
+      "train_duration_seconds": 7387.77,
+      "total_duration_seconds": 7396.83,
+      "peak_vram_gb": 12.42,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 1.001171588897705,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 0.8048721313476562,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.7486247539520263,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.6450254440307617,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.631305456161499,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.6416565895080566,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.5879551887512207,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.5785975933074952,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.5771357536315918,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.5654958724975586,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.5770238876342774,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.5491960525512696,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.5774093627929687,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 7679.48,
+    "export_report": {
+      "teacher": "deepseek",
+      "student": "qwen35_4b",
+      "models": {
+        "distill-deepseek-qwen35_4b:f16": {
+          "gguf": "results-v3/distillation/deepseek_qwen35_4b/gguf/distill-deepseek-qwen35_4b-f16.gguf",
+          "modelfile": "results-v3/distillation/deepseek_qwen35_4b/gguf/Modelfile.distill-deepseek-qwen35_4b-f16",
+          "size_gb": 7.846,
+          "tier": "Tier 2 (4B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-deepseek-qwen35-4b:q8_0": {
+          "gguf": "results-v3/distillation/deepseek_qwen35_4b/gguf/distill-deepseek-qwen35_4b-q8_0.gguf",
+          "modelfile": "results-v3/distillation/deepseek_qwen35_4b/gguf/Modelfile.distill-deepseek-qwen35_4b-q8_0",
+          "size_gb": 4.175,
+          "tier": "Tier 4 (2B Footprint)",
+          "type": "Hybrid (4B Distilled + Q8_0 Quantized)"
+        },
+        "distill-deepseek-qwen35-4b:q4_k_m": {
+          "gguf": "results-v3/distillation/deepseek_qwen35_4b/gguf/distill-deepseek-qwen35_4b-q4_k_m.gguf",
+          "modelfile": "results-v3/distillation/deepseek_qwen35_4b/gguf/Modelfile.distill-deepseek-qwen35_4b-q4_k_m",
+          "size_gb": 2.523,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (4B Distilled + Q4_K_M Quantized)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/deepseek_qwen35_4b/merged_16bit",
+        "merge_seconds": 71.72,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 7.853
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/deepseek_qwen35_4b/gguf/distill-deepseek-qwen35_4b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 7.846,
+        "seconds": 102.13
+      },
+      "q8_0": {
+        "gguf_path": "results-v3/distillation/deepseek_qwen35_4b/gguf/distill-deepseek-qwen35_4b-q8_0.gguf",
+        "quant_type": "Q8_0",
+        "size_gb": 4.175,
+        "seconds": 82.49
+      },
+      "q4_k_m": {
+        "gguf_path": "results-v3/distillation/deepseek_qwen35_4b/gguf/distill-deepseek-qwen35_4b-q4_k_m.gguf",
+        "quant_type": "Q4_K_M",
+        "size_gb": 2.523,
+        "seconds": 142.95
+      },
+      "total_export_seconds": 399.65
+    },
+    "export_wall_seconds": 423.12
+  },
+  "deepseek_falcon3_3b": {
+    "teacher": "deepseek",
+    "student": "falcon3_3b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-deepseek-falcon3_3b:f16": true,
+      "distill-deepseek-falcon3-3b:q6_k": true
+    },
+    "train_report": {
+      "teacher": "deepseek",
+      "student": "falcon3_3b",
+      "model_id": "tiiuae/Falcon3-3B-Instruct",
+      "data_path": "data-v3/distillation/unanimous_270/deepseek_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 479,
+        "max_tokens": 1567,
+        "avg_tokens": 736.3
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.6545,
+      "train_duration_seconds": 290.91,
+      "total_duration_seconds": 299.31,
+      "peak_vram_gb": 8.89,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 0.9323216438293457,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 0.8095611572265625,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.7740519046783447,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.6848487377166748,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.6443479537963868,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.6412303924560547,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.607606315612793,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.5938928127288818,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.5852630138397217,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.5632184982299805,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.5932486057281494,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.5587862491607666,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.5760955333709716,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 320.06,
+    "export_report": {
+      "teacher": "deepseek",
+      "student": "falcon3_3b",
+      "models": {
+        "distill-deepseek-falcon3_3b:f16": {
+          "gguf": "results-v3/distillation/deepseek_falcon3_3b/gguf/distill-deepseek-falcon3_3b-f16.gguf",
+          "modelfile": "results-v3/distillation/deepseek_falcon3_3b/gguf/Modelfile.distill-deepseek-falcon3_3b-f16",
+          "size_gb": 6.017,
+          "tier": "Tier 3 (3B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-deepseek-falcon3-3b:q6_k": {
+          "gguf": "results-v3/distillation/deepseek_falcon3_3b/gguf/distill-deepseek-falcon3_3b-q6_k.gguf",
+          "modelfile": "results-v3/distillation/deepseek_falcon3_3b/gguf/Modelfile.distill-deepseek-falcon3_3b-q6_k",
+          "size_gb": 2.471,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (3B Distilled + Q6_K Quantized)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/deepseek_falcon3_3b/merged_16bit",
+        "merge_seconds": 53.11,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 6.021
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/deepseek_falcon3_3b/gguf/distill-deepseek-falcon3_3b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 6.017,
+        "seconds": 76.12
+      },
+      "q6_k": {
+        "gguf_path": "results-v3/distillation/deepseek_falcon3_3b/gguf/distill-deepseek-falcon3_3b-q6_k.gguf",
+        "quant_type": "Q6_K",
+        "size_gb": 2.471,
+        "seconds": 84.4
+      },
+      "total_export_seconds": 213.89
+    },
+    "export_wall_seconds": 230.38
+  },
+  "deepseek_qwen3_1.7b": {
+    "teacher": "deepseek",
+    "student": "qwen3_1.7b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-deepseek-qwen3_1.7b:f16": true
+    },
+    "train_report": {
+      "teacher": "deepseek",
+      "student": "qwen3_1.7b",
+      "model_id": "Qwen/Qwen3-1.7B",
+      "data_path": "data-v3/distillation/unanimous_270/deepseek_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 439,
+        "max_tokens": 1411,
+        "avg_tokens": 670.5
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.9279,
+      "train_duration_seconds": 337.29,
+      "total_duration_seconds": 342.98,
+      "peak_vram_gb": 6.1,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 2.0133867263793945,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 1.289498996734619,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 1.0539143562316895,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.9142298698425293,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.8557568550109863,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.8415590286254883,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.771717643737793,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.7568709373474121,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.7606829166412353,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.7258841037750244,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.7498615264892579,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.7068734645843506,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.742729902267456,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 365.91,
+    "export_report": {
+      "teacher": "deepseek",
+      "student": "qwen3_1.7b",
+      "models": {
+        "distill-deepseek-qwen3_1.7b:f16": {
+          "gguf": "results-v3/distillation/deepseek_qwen3_1.7b/gguf/distill-deepseek-qwen3_1.7b-f16.gguf",
+          "modelfile": "results-v3/distillation/deepseek_qwen3_1.7b/gguf/Modelfile.distill-deepseek-qwen3_1.7b-f16",
+          "size_gb": 3.211,
+          "tier": "Tier 4 (2B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/deepseek_qwen3_1.7b/merged_16bit",
+        "merge_seconds": 30.76,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 3.215
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/deepseek_qwen3_1.7b/gguf/distill-deepseek-qwen3_1.7b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 3.211,
+        "seconds": 42.17
+      },
+      "total_export_seconds": 73.11
+    },
+    "export_wall_seconds": 82.7
+  },
+  "deepseek_falcon3_1b": {
+    "teacher": "deepseek",
+    "student": "falcon3_1b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-deepseek-falcon3_1b:f16": true
+    },
+    "train_report": {
+      "teacher": "deepseek",
+      "student": "falcon3_1b",
+      "model_id": "tiiuae/Falcon3-1B-Instruct",
+      "data_path": "data-v3/distillation/unanimous_270/deepseek_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 479,
+        "max_tokens": 1567,
+        "avg_tokens": 736.3
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.7847,
+      "train_duration_seconds": 207.47,
+      "total_duration_seconds": 213.28,
+      "peak_vram_gb": 5.79,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 1.0359882354736327,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 0.9244579315185547,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.9013172149658203,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.814266586303711,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.7872463703155518,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.7865441799163818,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.7510357856750488,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.7349289894104004,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.7175820350646973,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.6986071586608886,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.7264695167541504,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.6870440483093262,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.6996256828308105,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 230.26,
+    "export_report": {
+      "teacher": "deepseek",
+      "student": "falcon3_1b",
+      "models": {
+        "distill-deepseek-falcon3_1b:f16": {
+          "gguf": "results-v3/distillation/deepseek_falcon3_1b/gguf/distill-deepseek-falcon3_1b-f16.gguf",
+          "modelfile": "results-v3/distillation/deepseek_falcon3_1b/gguf/Modelfile.distill-deepseek-falcon3_1b-f16",
+          "size_gb": 3.114,
+          "tier": "Tier 5 (1B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/deepseek_falcon3_1b/merged_16bit",
+        "merge_seconds": 28.25,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 3.119
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/deepseek_falcon3_1b/gguf/distill-deepseek-falcon3_1b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 3.114,
+        "seconds": 42.24
+      },
+      "total_export_seconds": 70.65
+    },
+    "export_wall_seconds": 80.74
+  },
+  "codegemma_qwen35_4b": {
+    "teacher": "codegemma",
+    "student": "qwen35_4b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-codegemma-qwen35_4b:f16": true,
+      "distill-codegemma-qwen35-4b:q8_0": true,
+      "distill-codegemma-qwen35-4b:q4_k_m": true
+    },
+    "train_report": {
+      "teacher": "codegemma",
+      "student": "qwen35_4b",
+      "model_id": "Qwen/Qwen3.5-4B",
+      "data_path": "data-v3/distillation/unanimous_270/codegemma_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 428,
+        "max_tokens": 1358,
+        "avg_tokens": 708.9
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.35,
+      "train_duration_seconds": 3971.22,
+      "total_duration_seconds": 3979.24,
+      "peak_vram_gb": 12.21,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 0.6901074886322022,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 0.5193502902984619,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.42168264389038085,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.3665946006774902,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.33076038360595705,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.3191272974014282,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.27793662548065184,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.27949392795562744,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.295965313911438,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.2847264528274536,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.2756502628326416,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.27228431701660155,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.27105658054351806,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 4172.77,
+    "export_report": {
+      "teacher": "codegemma",
+      "student": "qwen35_4b",
+      "models": {
+        "distill-codegemma-qwen35_4b:f16": {
+          "gguf": "results-v3/distillation/codegemma_qwen35_4b/gguf/distill-codegemma-qwen35_4b-f16.gguf",
+          "modelfile": "results-v3/distillation/codegemma_qwen35_4b/gguf/Modelfile.distill-codegemma-qwen35_4b-f16",
+          "size_gb": 7.846,
+          "tier": "Tier 2 (4B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-codegemma-qwen35-4b:q8_0": {
+          "gguf": "results-v3/distillation/codegemma_qwen35_4b/gguf/distill-codegemma-qwen35_4b-q8_0.gguf",
+          "modelfile": "results-v3/distillation/codegemma_qwen35_4b/gguf/Modelfile.distill-codegemma-qwen35_4b-q8_0",
+          "size_gb": 4.175,
+          "tier": "Tier 4 (2B Footprint)",
+          "type": "Hybrid (4B Distilled + Q8_0 Quantized)"
+        },
+        "distill-codegemma-qwen35-4b:q4_k_m": {
+          "gguf": "results-v3/distillation/codegemma_qwen35_4b/gguf/distill-codegemma-qwen35_4b-q4_k_m.gguf",
+          "modelfile": "results-v3/distillation/codegemma_qwen35_4b/gguf/Modelfile.distill-codegemma-qwen35_4b-q4_k_m",
+          "size_gb": 2.523,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (4B Distilled + Q4_K_M Quantized)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/codegemma_qwen35_4b/merged_16bit",
+        "merge_seconds": 69.85,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 7.853
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/codegemma_qwen35_4b/gguf/distill-codegemma-qwen35_4b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 7.846,
+        "seconds": 106.47
+      },
+      "q8_0": {
+        "gguf_path": "results-v3/distillation/codegemma_qwen35_4b/gguf/distill-codegemma-qwen35_4b-q8_0.gguf",
+        "quant_type": "Q8_0",
+        "size_gb": 4.175,
+        "seconds": 88.75
+      },
+      "q4_k_m": {
+        "gguf_path": "results-v3/distillation/codegemma_qwen35_4b/gguf/distill-codegemma-qwen35_4b-q4_k_m.gguf",
+        "quant_type": "Q4_K_M",
+        "size_gb": 2.523,
+        "seconds": 146.27
+      },
+      "total_export_seconds": 411.71
+    },
+    "export_wall_seconds": 439.1
+  },
+  "codegemma_falcon3_3b": {
+    "teacher": "codegemma",
+    "student": "falcon3_3b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-codegemma-falcon3_3b:f16": true,
+      "distill-codegemma-falcon3-3b:q6_k": true
+    },
+    "train_report": {
+      "teacher": "codegemma",
+      "student": "falcon3_3b",
+      "model_id": "tiiuae/Falcon3-3B-Instruct",
+      "data_path": "data-v3/distillation/unanimous_270/codegemma_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 450,
+        "max_tokens": 1489,
+        "avg_tokens": 760.5
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.3829,
+      "train_duration_seconds": 351.84,
+      "total_duration_seconds": 360.37,
+      "peak_vram_gb": 8.78,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 0.6644776344299317,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 0.5949901580810547,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.4895817756652832,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.42499289512634275,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.37108521461486815,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.3515063524246216,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.31366331577301027,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.3187070608139038,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.3188021183013916,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.30310564041137694,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.2981140375137329,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.2909979820251465,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.2947850227355957,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 388.14,
+    "export_report": {
+      "teacher": "codegemma",
+      "student": "falcon3_3b",
+      "models": {
+        "distill-codegemma-falcon3_3b:f16": {
+          "gguf": "results-v3/distillation/codegemma_falcon3_3b/gguf/distill-codegemma-falcon3_3b-f16.gguf",
+          "modelfile": "results-v3/distillation/codegemma_falcon3_3b/gguf/Modelfile.distill-codegemma-falcon3_3b-f16",
+          "size_gb": 6.017,
+          "tier": "Tier 3 (3B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-codegemma-falcon3-3b:q6_k": {
+          "gguf": "results-v3/distillation/codegemma_falcon3_3b/gguf/distill-codegemma-falcon3_3b-q6_k.gguf",
+          "modelfile": "results-v3/distillation/codegemma_falcon3_3b/gguf/Modelfile.distill-codegemma-falcon3_3b-q6_k",
+          "size_gb": 2.471,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (3B Distilled + Q6_K Quantized)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/codegemma_falcon3_3b/merged_16bit",
+        "merge_seconds": 56.49,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 6.021
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/codegemma_falcon3_3b/gguf/distill-codegemma-falcon3_3b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 6.017,
+        "seconds": 75.77
+      },
+      "q6_k": {
+        "gguf_path": "results-v3/distillation/codegemma_falcon3_3b/gguf/distill-codegemma-falcon3_3b-q6_k.gguf",
+        "quant_type": "Q6_K",
+        "size_gb": 2.471,
+        "seconds": 85.74
+      },
+      "total_export_seconds": 218.26
+    },
+    "export_wall_seconds": 235.5
+  },
+  "codegemma_qwen3_1.7b": {
+    "teacher": "codegemma",
+    "student": "qwen3_1.7b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-codegemma-qwen3_1.7b:f16": true
+    },
+    "train_report": {
+      "teacher": "codegemma",
+      "student": "qwen3_1.7b",
+      "model_id": "Qwen/Qwen3-1.7B",
+      "data_path": "data-v3/distillation/unanimous_270/codegemma_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 415,
+        "max_tokens": 1338,
+        "avg_tokens": 681.5
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.5605,
+      "train_duration_seconds": 342.35,
+      "total_duration_seconds": 348.41,
+      "peak_vram_gb": 5.97,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 1.4048819541931152,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 0.9175726890563964,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.639348030090332,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.5613776683807373,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.5016544818878174,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.47845940589904784,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.4290633201599121,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.43122196197509766,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.4332911491394043,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.4107998847961426,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.39626824855804443,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.3940819978713989,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.3922348737716675,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 374.79,
+    "export_report": {
+      "teacher": "codegemma",
+      "student": "qwen3_1.7b",
+      "models": {
+        "distill-codegemma-qwen3_1.7b:f16": {
+          "gguf": "results-v3/distillation/codegemma_qwen3_1.7b/gguf/distill-codegemma-qwen3_1.7b-f16.gguf",
+          "modelfile": "results-v3/distillation/codegemma_qwen3_1.7b/gguf/Modelfile.distill-codegemma-qwen3_1.7b-f16",
+          "size_gb": 3.211,
+          "tier": "Tier 4 (2B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/codegemma_qwen3_1.7b/merged_16bit",
+        "merge_seconds": 28.84,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 3.215
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/codegemma_qwen3_1.7b/gguf/distill-codegemma-qwen3_1.7b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 3.211,
+        "seconds": 44.52
+      },
+      "total_export_seconds": 73.54
+    },
+    "export_wall_seconds": 83.65
+  },
+  "codegemma_falcon3_1b": {
+    "teacher": "codegemma",
+    "student": "falcon3_1b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-codegemma-falcon3_1b:f16": true
+    },
+    "train_report": {
+      "teacher": "codegemma",
+      "student": "falcon3_1b",
+      "model_id": "tiiuae/Falcon3-1B-Instruct",
+      "data_path": "data-v3/distillation/unanimous_270/codegemma_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 450,
+        "max_tokens": 1489,
+        "avg_tokens": 760.5
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.4843,
+      "train_duration_seconds": 247.5,
+      "total_duration_seconds": 253.49,
+      "peak_vram_gb": 5.68,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 0.7057792663574218,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 0.6678520679473877,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.6043225765228272,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.5500967979431153,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.4778472900390625,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.47385101318359374,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.42339296340942384,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.4318425178527832,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.4345416069030762,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.4091072082519531,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.4000363826751709,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.38794775009155275,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.3895751476287842,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 274.37,
+    "export_report": {
+      "teacher": "codegemma",
+      "student": "falcon3_1b",
+      "models": {
+        "distill-codegemma-falcon3_1b:f16": {
+          "gguf": "results-v3/distillation/codegemma_falcon3_1b/gguf/distill-codegemma-falcon3_1b-f16.gguf",
+          "modelfile": "results-v3/distillation/codegemma_falcon3_1b/gguf/Modelfile.distill-codegemma-falcon3_1b-f16",
+          "size_gb": 3.114,
+          "tier": "Tier 5 (1B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/codegemma_falcon3_1b/merged_16bit",
+        "merge_seconds": 34.81,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 3.119
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/codegemma_falcon3_1b/gguf/distill-codegemma-falcon3_1b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 3.114,
+        "seconds": 43.05
+      },
+      "total_export_seconds": 78.02
+    },
+    "export_wall_seconds": 89.28
+  },
+  "mistral_qwen35_4b": {
+    "teacher": "mistral",
+    "student": "qwen35_4b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-mistral-qwen35_4b:f16": true,
+      "distill-mistral-qwen35-4b:q8_0": true,
+      "distill-mistral-qwen35-4b:q4_k_m": true
+    },
+    "train_report": {
+      "teacher": "mistral",
+      "student": "qwen35_4b",
+      "model_id": "Qwen/Qwen3.5-4B",
+      "data_path": "data-v3/distillation/unanimous_270/mistral_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 440,
+        "max_tokens": 1307,
+        "avg_tokens": 684.6
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.4949,
+      "train_duration_seconds": 1513.31,
+      "total_duration_seconds": 1522.05,
+      "peak_vram_gb": 12.08,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 0.8318638801574707,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 0.6758056640625,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.5464096069335938,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.45786318778991697,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.4790511608123779,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.4597312450408936,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.4783333301544189,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.42567925453186034,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.42308716773986815,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.42534213066101073,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.4272951602935791,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.4310549259185791,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.4307545185089111,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 1610.18,
+    "export_report": {
+      "teacher": "mistral",
+      "student": "qwen35_4b",
+      "models": {
+        "distill-mistral-qwen35_4b:f16": {
+          "gguf": "results-v3/distillation/mistral_qwen35_4b/gguf/distill-mistral-qwen35_4b-f16.gguf",
+          "modelfile": "results-v3/distillation/mistral_qwen35_4b/gguf/Modelfile.distill-mistral-qwen35_4b-f16",
+          "size_gb": 7.846,
+          "tier": "Tier 2 (4B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-mistral-qwen35-4b:q8_0": {
+          "gguf": "results-v3/distillation/mistral_qwen35_4b/gguf/distill-mistral-qwen35_4b-q8_0.gguf",
+          "modelfile": "results-v3/distillation/mistral_qwen35_4b/gguf/Modelfile.distill-mistral-qwen35_4b-q8_0",
+          "size_gb": 4.175,
+          "tier": "Tier 4 (2B Footprint)",
+          "type": "Hybrid (4B Distilled + Q8_0 Quantized)"
+        },
+        "distill-mistral-qwen35-4b:q4_k_m": {
+          "gguf": "results-v3/distillation/mistral_qwen35_4b/gguf/distill-mistral-qwen35_4b-q4_k_m.gguf",
+          "modelfile": "results-v3/distillation/mistral_qwen35_4b/gguf/Modelfile.distill-mistral-qwen35_4b-q4_k_m",
+          "size_gb": 2.523,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (4B Distilled + Q4_K_M Quantized)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/mistral_qwen35_4b/merged_16bit",
+        "merge_seconds": 93.02,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 7.853
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/mistral_qwen35_4b/gguf/distill-mistral-qwen35_4b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 7.846,
+        "seconds": 99.84
+      },
+      "q8_0": {
+        "gguf_path": "results-v3/distillation/mistral_qwen35_4b/gguf/distill-mistral-qwen35_4b-q8_0.gguf",
+        "quant_type": "Q8_0",
+        "size_gb": 4.175,
+        "seconds": 84.26
+      },
+      "q4_k_m": {
+        "gguf_path": "results-v3/distillation/mistral_qwen35_4b/gguf/distill-mistral-qwen35_4b-q4_k_m.gguf",
+        "quant_type": "Q4_K_M",
+        "size_gb": 2.523,
+        "seconds": 143.49
+      },
+      "total_export_seconds": 420.99
+    },
+    "export_wall_seconds": 450.95
+  },
+  "mistral_falcon3_3b": {
+    "teacher": "mistral",
+    "student": "falcon3_3b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-mistral-falcon3_3b:f16": true,
+      "distill-mistral-falcon3-3b:q6_k": true
+    },
+    "train_report": {
+      "teacher": "mistral",
+      "student": "falcon3_3b",
+      "model_id": "tiiuae/Falcon3-3B-Instruct",
+      "data_path": "data-v3/distillation/unanimous_270/mistral_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 458,
+        "max_tokens": 1437,
+        "avg_tokens": 729.4
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.521,
+      "train_duration_seconds": 270.79,
+      "total_duration_seconds": 277.91,
+      "peak_vram_gb": 8.69,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 0.7949828147888184,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 0.7283422470092773,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.6252906322479248,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.5234248638153076,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.5179592132568359,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.4789238929748535,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.501105546951294,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.4500590324401855,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.44084858894348145,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.4428990364074707,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.44467663764953613,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.4506199836730957,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.43782382011413573,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 301.2,
+    "export_report": {
+      "teacher": "mistral",
+      "student": "falcon3_3b",
+      "models": {
+        "distill-mistral-falcon3_3b:f16": {
+          "gguf": "results-v3/distillation/mistral_falcon3_3b/gguf/distill-mistral-falcon3_3b-f16.gguf",
+          "modelfile": "results-v3/distillation/mistral_falcon3_3b/gguf/Modelfile.distill-mistral-falcon3_3b-f16",
+          "size_gb": 6.017,
+          "tier": "Tier 3 (3B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-mistral-falcon3-3b:q6_k": {
+          "gguf": "results-v3/distillation/mistral_falcon3_3b/gguf/distill-mistral-falcon3_3b-q6_k.gguf",
+          "modelfile": "results-v3/distillation/mistral_falcon3_3b/gguf/Modelfile.distill-mistral-falcon3_3b-q6_k",
+          "size_gb": 2.471,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (3B Distilled + Q6_K Quantized)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/mistral_falcon3_3b/merged_16bit",
+        "merge_seconds": 51.08,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 6.021
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/mistral_falcon3_3b/gguf/distill-mistral-falcon3_3b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 6.017,
+        "seconds": 76.14
+      },
+      "q6_k": {
+        "gguf_path": "results-v3/distillation/mistral_falcon3_3b/gguf/distill-mistral-falcon3_3b-q6_k.gguf",
+        "quant_type": "Q6_K",
+        "size_gb": 2.471,
+        "seconds": 85.57
+      },
+      "total_export_seconds": 213.05
+    },
+    "export_wall_seconds": 231.3
+  },
+  "mistral_qwen3_1.7b": {
+    "teacher": "mistral",
+    "student": "qwen3_1.7b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-mistral-qwen3_1.7b:f16": true
+    },
+    "train_report": {
+      "teacher": "mistral",
+      "student": "qwen3_1.7b",
+      "model_id": "Qwen/Qwen3-1.7B",
+      "data_path": "data-v3/distillation/unanimous_270/mistral_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 423,
+        "max_tokens": 1286,
+        "avg_tokens": 660.2
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.7492,
+      "train_duration_seconds": 334.65,
+      "total_duration_seconds": 342.38,
+      "peak_vram_gb": 5.86,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 1.6538814544677733,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 1.1400036811828613,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.8439553260803223,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.7237497806549072,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.7049571514129639,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.6500742912292481,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.6565502643585205,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.5995382308959961,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.5801110744476319,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.5709990978240966,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.580728816986084,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.5883617401123047,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.5794081687927246,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 369.59,
+    "export_report": {
+      "teacher": "mistral",
+      "student": "qwen3_1.7b",
+      "models": {
+        "distill-mistral-qwen3_1.7b:f16": {
+          "gguf": "results-v3/distillation/mistral_qwen3_1.7b/gguf/distill-mistral-qwen3_1.7b-f16.gguf",
+          "modelfile": "results-v3/distillation/mistral_qwen3_1.7b/gguf/Modelfile.distill-mistral-qwen3_1.7b-f16",
+          "size_gb": 3.211,
+          "tier": "Tier 4 (2B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/mistral_qwen3_1.7b/merged_16bit",
+        "merge_seconds": 28.98,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 3.215
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/mistral_qwen3_1.7b/gguf/distill-mistral-qwen3_1.7b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 3.211,
+        "seconds": 44.86
+      },
+      "total_export_seconds": 74.02
+    },
+    "export_wall_seconds": 84.46
+  },
+  "mistral_falcon3_1b": {
+    "teacher": "mistral",
+    "student": "falcon3_1b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-mistral-falcon3_1b:f16": true
+    },
+    "train_report": {
+      "teacher": "mistral",
+      "student": "falcon3_1b",
+      "model_id": "tiiuae/Falcon3-1B-Instruct",
+      "data_path": "data-v3/distillation/unanimous_270/mistral_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 458,
+        "max_tokens": 1437,
+        "avg_tokens": 729.4
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.6434,
+      "train_duration_seconds": 196.26,
+      "total_duration_seconds": 203.29,
+      "peak_vram_gb": 5.59,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 0.8942258834838868,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 0.8286112785339356,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.7566956996917724,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.6637368202209473,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.657750129699707,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.6119069576263427,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.625102949142456,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.5817083835601806,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.5656401157379151,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.5671316146850586,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.5668562889099121,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.5620460987091065,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.5539688110351563,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 222.26,
+    "export_report": {
+      "teacher": "mistral",
+      "student": "falcon3_1b",
+      "models": {
+        "distill-mistral-falcon3_1b:f16": {
+          "gguf": "results-v3/distillation/mistral_falcon3_1b/gguf/distill-mistral-falcon3_1b-f16.gguf",
+          "modelfile": "results-v3/distillation/mistral_falcon3_1b/gguf/Modelfile.distill-mistral-falcon3_1b-f16",
+          "size_gb": 3.114,
+          "tier": "Tier 5 (1B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/mistral_falcon3_1b/merged_16bit",
+        "merge_seconds": 27.43,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 3.119
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/mistral_falcon3_1b/gguf/distill-mistral-falcon3_1b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 3.114,
+        "seconds": 42.92
+      },
+      "total_export_seconds": 70.52
+    },
+    "export_wall_seconds": 80.97
+  },
+  "codellama_qwen35_4b": {
+    "teacher": "codellama",
+    "student": "qwen35_4b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-codellama-qwen35_4b:f16": true,
+      "distill-codellama-qwen35-4b:q8_0": true,
+      "distill-codellama-qwen35-4b:q4_k_m": true
+    },
+    "train_report": {
+      "teacher": "codellama",
+      "student": "qwen35_4b",
+      "model_id": "Qwen/Qwen3.5-4B",
+      "data_path": "data-v3/distillation/unanimous_270/codellama_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 379,
+        "max_tokens": 1503,
+        "avg_tokens": 601.1
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.41,
+      "train_duration_seconds": 1292.95,
+      "total_duration_seconds": 1301.29,
+      "peak_vram_gb": 12.63,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 0.7601871013641357,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 0.5899752140045166,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.44408631324768066,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.4135941982269287,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.39093546867370604,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.39478378295898436,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.35222392082214354,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.3293365240097046,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.33117644786834716,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.3553493499755859,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.3515633583068848,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.32753279209136965,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.33042569160461427,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 1383.34,
+    "export_report": {
+      "teacher": "codellama",
+      "student": "qwen35_4b",
+      "models": {
+        "distill-codellama-qwen35_4b:f16": {
+          "gguf": "results-v3/distillation/codellama_qwen35_4b/gguf/distill-codellama-qwen35_4b-f16.gguf",
+          "modelfile": "results-v3/distillation/codellama_qwen35_4b/gguf/Modelfile.distill-codellama-qwen35_4b-f16",
+          "size_gb": 7.846,
+          "tier": "Tier 2 (4B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-codellama-qwen35-4b:q8_0": {
+          "gguf": "results-v3/distillation/codellama_qwen35_4b/gguf/distill-codellama-qwen35_4b-q8_0.gguf",
+          "modelfile": "results-v3/distillation/codellama_qwen35_4b/gguf/Modelfile.distill-codellama-qwen35_4b-q8_0",
+          "size_gb": 4.175,
+          "tier": "Tier 4 (2B Footprint)",
+          "type": "Hybrid (4B Distilled + Q8_0 Quantized)"
+        },
+        "distill-codellama-qwen35-4b:q4_k_m": {
+          "gguf": "results-v3/distillation/codellama_qwen35_4b/gguf/distill-codellama-qwen35_4b-q4_k_m.gguf",
+          "modelfile": "results-v3/distillation/codellama_qwen35_4b/gguf/Modelfile.distill-codellama-qwen35_4b-q4_k_m",
+          "size_gb": 2.523,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (4B Distilled + Q4_K_M Quantized)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/codellama_qwen35_4b/merged_16bit",
+        "merge_seconds": 77.18,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 7.853
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/codellama_qwen35_4b/gguf/distill-codellama-qwen35_4b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 7.846,
+        "seconds": 101.84
+      },
+      "q8_0": {
+        "gguf_path": "results-v3/distillation/codellama_qwen35_4b/gguf/distill-codellama-qwen35_4b-q8_0.gguf",
+        "quant_type": "Q8_0",
+        "size_gb": 4.175,
+        "seconds": 82.35
+      },
+      "q4_k_m": {
+        "gguf_path": "results-v3/distillation/codellama_qwen35_4b/gguf/distill-codellama-qwen35_4b-q4_k_m.gguf",
+        "quant_type": "Q4_K_M",
+        "size_gb": 2.523,
+        "seconds": 143.64
+      },
+      "total_export_seconds": 405.38
+    },
+    "export_wall_seconds": 434.88
+  },
+  "codellama_falcon3_3b": {
+    "teacher": "codellama",
+    "student": "falcon3_3b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-codellama-falcon3_3b:f16": true,
+      "distill-codellama-falcon3-3b:q6_k": true
+    },
+    "train_report": {
+      "teacher": "codellama",
+      "student": "falcon3_3b",
+      "model_id": "tiiuae/Falcon3-3B-Instruct",
+      "data_path": "data-v3/distillation/unanimous_270/codellama_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 392,
+        "max_tokens": 1633,
+        "avg_tokens": 633.4
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.4829,
+      "train_duration_seconds": 270.13,
+      "total_duration_seconds": 277.62,
+      "peak_vram_gb": 9.01,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 0.868553638458252,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 0.75811767578125,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.5995132446289062,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.5198414325714111,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.4689940452575684,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.44669408798217775,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.4018569469451904,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.3892548084259033,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.3690221071243286,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.3906684160232544,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.3843543291091919,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.3631716012954712,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.36916265487670896,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 302.07,
+    "export_report": {
+      "teacher": "codellama",
+      "student": "falcon3_3b",
+      "models": {
+        "distill-codellama-falcon3_3b:f16": {
+          "gguf": "results-v3/distillation/codellama_falcon3_3b/gguf/distill-codellama-falcon3_3b-f16.gguf",
+          "modelfile": "results-v3/distillation/codellama_falcon3_3b/gguf/Modelfile.distill-codellama-falcon3_3b-f16",
+          "size_gb": 6.017,
+          "tier": "Tier 3 (3B)",
+          "type": "Pure Distillation (FP16 Student)"
+        },
+        "distill-codellama-falcon3-3b:q6_k": {
+          "gguf": "results-v3/distillation/codellama_falcon3_3b/gguf/distill-codellama-falcon3_3b-q6_k.gguf",
+          "modelfile": "results-v3/distillation/codellama_falcon3_3b/gguf/Modelfile.distill-codellama-falcon3_3b-q6_k",
+          "size_gb": 2.471,
+          "tier": "Tier 5 (1B Footprint)",
+          "type": "Hybrid (3B Distilled + Q6_K Quantized)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/codellama_falcon3_3b/merged_16bit",
+        "merge_seconds": 50.47,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 6.021
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/codellama_falcon3_3b/gguf/distill-codellama-falcon3_3b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 6.017,
+        "seconds": 75.56
+      },
+      "q6_k": {
+        "gguf_path": "results-v3/distillation/codellama_falcon3_3b/gguf/distill-codellama-falcon3_3b-q6_k.gguf",
+        "quant_type": "Q6_K",
+        "size_gb": 2.471,
+        "seconds": 84.2
+      },
+      "total_export_seconds": 210.5
+    },
+    "export_wall_seconds": 229.49
+  },
+  "codellama_qwen3_1.7b": {
+    "teacher": "codellama",
+    "student": "qwen3_1.7b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-codellama-qwen3_1.7b:f16": true
+    },
+    "train_report": {
+      "teacher": "codellama",
+      "student": "qwen3_1.7b",
+      "model_id": "Qwen/Qwen3-1.7B",
+      "data_path": "data-v3/distillation/unanimous_270/codellama_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 368,
+        "max_tokens": 1483,
+        "avg_tokens": 583.6
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.6504,
+      "train_duration_seconds": 336.42,
+      "total_duration_seconds": 342.06,
+      "peak_vram_gb": 6.23,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 1.6496770858764649,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 1.0697956085205078,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.7326885223388672,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.6651862144470215,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.5948063373565674,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.5654802322387695,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.4962128162384033,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.47081408500671384,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.46691317558288575,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.4880259037017822,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.46960902214050293,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.4529866695404053,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.4390544414520264,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 369.31,
+    "export_report": {
+      "teacher": "codellama",
+      "student": "qwen3_1.7b",
+      "models": {
+        "distill-codellama-qwen3_1.7b:f16": {
+          "gguf": "results-v3/distillation/codellama_qwen3_1.7b/gguf/distill-codellama-qwen3_1.7b-f16.gguf",
+          "modelfile": "results-v3/distillation/codellama_qwen3_1.7b/gguf/Modelfile.distill-codellama-qwen3_1.7b-f16",
+          "size_gb": 3.211,
+          "tier": "Tier 4 (2B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/codellama_qwen3_1.7b/merged_16bit",
+        "merge_seconds": 29.59,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 3.215
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/codellama_qwen3_1.7b/gguf/distill-codellama-qwen3_1.7b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 3.211,
+        "seconds": 44.44
+      },
+      "total_export_seconds": 74.21
+    },
+    "export_wall_seconds": 84.81
+  },
+  "codellama_falcon3_1b": {
+    "teacher": "codellama",
+    "student": "falcon3_1b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-codellama-falcon3_1b:f16": true
+    },
+    "train_report": {
+      "teacher": "codellama",
+      "student": "falcon3_1b",
+      "model_id": "tiiuae/Falcon3-1B-Instruct",
+      "data_path": "data-v3/distillation/unanimous_270/codellama_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 392,
+        "max_tokens": 1633,
+        "avg_tokens": 633.4
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.583,
+      "train_duration_seconds": 195.77,
+      "total_duration_seconds": 200.99,
+      "peak_vram_gb": 5.9,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 0.9097299575805664,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 0.8250988006591797,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.7110870838165283,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.653586483001709,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.595447587966919,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.5686180114746093,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.5175707817077637,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.4980450630187988,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.47445039749145507,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.4952532291412354,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.48027677536010743,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.45721774101257323,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.45208172798156737,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 220.12,
+    "export_report": {
+      "teacher": "codellama",
+      "student": "falcon3_1b",
+      "models": {
+        "distill-codellama-falcon3_1b:f16": {
+          "gguf": "results-v3/distillation/codellama_falcon3_1b/gguf/distill-codellama-falcon3_1b-f16.gguf",
+          "modelfile": "results-v3/distillation/codellama_falcon3_1b/gguf/Modelfile.distill-codellama-falcon3_1b-f16",
+          "size_gb": 3.114,
+          "tier": "Tier 5 (1B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/codellama_falcon3_1b/merged_16bit",
+        "merge_seconds": 26.42,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 3.119
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/codellama_falcon3_1b/gguf/distill-codellama-falcon3_1b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 3.114,
+        "seconds": 43.25
+      },
+      "total_export_seconds": 69.84
+    },
+    "export_wall_seconds": 80.93
+  },
+  "qwen25_falcon3_1b": {
+    "teacher": "qwen25",
+    "student": "falcon3_1b",
+    "train_status": "COMPLETED",
+    "export_status": "COMPLETED",
+    "ollama_status": {
+      "distill-qwen25-falcon3_1b:f16": true
+    },
+    "train_report": {
+      "teacher": "qwen25",
+      "student": "falcon3_1b",
+      "model_id": "tiiuae/Falcon3-1B-Instruct",
+      "data_path": "data-v3/distillation/unanimous_270/qwen25_consensus270_sft.jsonl",
+      "data_stats": {
+        "num_records": 270,
+        "min_tokens": 446,
+        "max_tokens": 1671,
+        "avg_tokens": 670.2
+      },
+      "epochs": 2,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "effective_batch_size": 8,
+      "learning_rate": 0.0001,
+      "max_seq_length": 2048,
+      "lora_r": 16,
+      "lora_alpha": 16,
+      "smoke_steps": 0,
+      "training_steps": 68,
+      "final_loss": 0.6314,
+      "train_duration_seconds": 205.84,
+      "total_duration_seconds": 210.74,
+      "peak_vram_gb": 5.95,
+      "step_losses": [
+        {
+          "step": 5,
+          "epoch": 0.148,
+          "loss": 0.8381073951721192,
+          "learning_rate": 8e-05
+        },
+        {
+          "step": 10,
+          "epoch": 0.296,
+          "loss": 0.7765932083129883,
+          "learning_rate": 9.900862439242719e-05
+        },
+        {
+          "step": 15,
+          "epoch": 0.444,
+          "loss": 0.7194382190704346,
+          "learning_rate": 9.504844339512095e-05
+        },
+        {
+          "step": 20,
+          "epoch": 0.593,
+          "loss": 0.6812248229980469,
+          "learning_rate": 8.83022221559489e-05
+        },
+        {
+          "step": 25,
+          "epoch": 0.741,
+          "loss": 0.634009599685669,
+          "learning_rate": 7.91871836117395e-05
+        },
+        {
+          "step": 30,
+          "epoch": 0.889,
+          "loss": 0.662200927734375,
+          "learning_rate": 6.826705121831976e-05
+        },
+        {
+          "step": 35,
+          "epoch": 1.03,
+          "loss": 0.5682097434997558,
+          "learning_rate": 5.621718523237427e-05
+        },
+        {
+          "step": 40,
+          "epoch": 1.178,
+          "loss": 0.587691068649292,
+          "learning_rate": 4.378281476762576e-05
+        },
+        {
+          "step": 45,
+          "epoch": 1.326,
+          "loss": 0.5529173374176025,
+          "learning_rate": 3.173294878168025e-05
+        },
+        {
+          "step": 50,
+          "epoch": 1.474,
+          "loss": 0.5504764080047607,
+          "learning_rate": 2.0812816388260518e-05
+        },
+        {
+          "step": 55,
+          "epoch": 1.622,
+          "loss": 0.5646241188049317,
+          "learning_rate": 1.1697777844051105e-05
+        },
+        {
+          "step": 60,
+          "epoch": 1.77,
+          "loss": 0.5645854949951172,
+          "learning_rate": 4.951556604879048e-06
+        },
+        {
+          "step": 65,
+          "epoch": 1.919,
+          "loss": 0.5526332855224609,
+          "learning_rate": 9.913756075728087e-07
+        }
+      ],
+      "status": "COMPLETED"
+    },
+    "train_wall_seconds": 230.11,
+    "export_report": {
+      "teacher": "qwen25",
+      "student": "falcon3_1b",
+      "models": {
+        "distill-qwen25-falcon3_1b:f16": {
+          "gguf": "results-v3/distillation/qwen25_falcon3_1b/gguf/distill-qwen25-falcon3_1b-f16.gguf",
+          "modelfile": "results-v3/distillation/qwen25_falcon3_1b/gguf/Modelfile.distill-qwen25-falcon3_1b-f16",
+          "size_gb": 3.114,
+          "tier": "Tier 5 (1B)",
+          "type": "Pure Distillation (FP16 Student)"
+        }
+      },
+      "merge": {
+        "merged_dir": "results-v3/distillation/qwen25_falcon3_1b/merged_16bit",
+        "merge_seconds": 28.84,
+        "safetensors_files": [
+          "model.safetensors"
+        ],
+        "total_size_gb": 3.119
+      },
+      "f16": {
+        "gguf_path": "results-v3/distillation/qwen25_falcon3_1b/gguf/distill-qwen25-falcon3_1b-f16.gguf",
+        "outtype": "f16",
+        "size_gb": 3.114,
+        "seconds": 40.42
+      },
+      "total_export_seconds": 69.43
+    },
+    "export_wall_seconds": 79.82
+  }
+}

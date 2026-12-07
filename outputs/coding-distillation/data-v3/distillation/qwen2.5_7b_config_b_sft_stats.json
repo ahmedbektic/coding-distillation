@@ -1,0 +1,89 @@
+{
+  "teacher_slug": "qwen2.5_7b-instruct-fp16",
+  "configuration": "config_b",
+  "eligible_count": 606,
+  "from_verified_export": 605,
+  "from_raw_accepted_only": 1,
+  "duplicate_count": 0,
+  "duplicate_ids": [],
+  "excluded_count": 0,
+  "excluded_records": [],
+  "sources": {
+    "codewars": 383,
+    "mbpp": 223
+  },
+  "signatures_present": 606,
+  "attempts_distribution": {
+    "0": 332,
+    "1": 216,
+    "2": 39,
+    "3": 18,
+    "4": 1
+  },
+  "sft_dataset_path": "data-v3\\distillation\\qwen2.5_7b_config_b_sft.jsonl",
+  "heldout_eval_path": "data-v3\\distillation\\heldout_eval_subset.jsonl",
+  "heldout_eval_count": 12,
+  "token_stats": {
+    "tokenizer": "Qwen/Qwen3.5-4B",
+    "prompt_tokens": {
+      "count": 606,
+      "min": 174,
+      "p25": 185,
+      "median": 267,
+      "mean": 307.1,
+      "p90": 493,
+      "p95": 587,
+      "p99": 788,
+      "max": 1026,
+      "gt_1024": 1,
+      "gt_1536": 0,
+      "gt_2048": 0,
+      "gt_2560": 0,
+      "gt_3072": 0,
+      "gt_4096": 0
+    },
+    "completion_tokens": {
+      "count": 606,
+      "min": 241,
+      "p25": 332,
+      "median": 397,
+      "mean": 411.5,
+      "p90": 534,
+      "p95": 583,
+      "p99": 667,
+      "max": 965,
+      "gt_1024": 0,
+      "gt_1536": 0,
+      "gt_2048": 0,
+      "gt_2560": 0,
+      "gt_3072": 0,
+      "gt_4096": 0
+    },
+    "full_tokens": {
+      "count": 606,
+      "min": 419,
+      "p25": 543,
+      "median": 663,
+      "mean": 718.6,
+      "p90": 1010,
+      "p95": 1129,
+      "p99": 1375,
+      "max": 1862,
+      "gt_1024": 56,
+      "gt_1536": 2,
+      "gt_2048": 0,
+      "gt_2560": 0,
+      "gt_3072": 0,
+      "gt_4096": 0
+    },
+    "total_training_tokens_1_epoch": 435466,
+    "total_completion_tokens_1_epoch": 249388,
+    "longest_example": {
+      "problem_id": "ce0cb39d32b17a3d4c3572aa6622f49ac49f431470a05ae13817098739a565e1",
+      "source": "codewars",
+      "prompt_tokens": 1023,
+      "completion_tokens": 839,
+      "full_tokens": 1862
+    }
+  }
+}

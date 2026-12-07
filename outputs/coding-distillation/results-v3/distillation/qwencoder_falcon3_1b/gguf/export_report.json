@@ -1,0 +1,28 @@
+{
+  "teacher": "qwencoder",
+  "student": "falcon3_1b",
+  "models": {
+    "distill-qwencoder-falcon3_1b:f16": {
+      "gguf": "results-v3/distillation/qwencoder_falcon3_1b/gguf/distill-qwencoder-falcon3_1b-f16.gguf",
+      "modelfile": "results-v3/distillation/qwencoder_falcon3_1b/gguf/Modelfile.distill-qwencoder-falcon3_1b-f16",
+      "size_gb": 3.114,
+      "tier": "Tier 5 (1B)",
+      "type": "Pure Distillation (FP16 Student)"
+    }
+  },
+  "merge": {
+    "merged_dir": "results-v3/distillation/qwencoder_falcon3_1b/merged_16bit",
+    "merge_seconds": 34.6,
+    "safetensors_files": [
+      "model.safetensors"
+    ],
+    "total_size_gb": 3.119
+  },
+  "f16": {
+    "gguf_path": "results-v3/distillation/qwencoder_falcon3_1b/gguf/distill-qwencoder-falcon3_1b-f16.gguf",
+    "outtype": "f16",
+    "size_gb": 3.114,
+    "seconds": 43.52
+  },
+  "total_export_seconds": 78.3
+}

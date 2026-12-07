@@ -1,0 +1,5 @@
+[2026-11-20 10:38:19] ==========================================================
+[2026-11-20 10:38:19] Pass 3 Watcher initialized.
+[2026-11-20 10:38:19] Target process to wait for: PID 5352 (Pass 2 pipeline runner/watcher)
+[2026-11-20 10:38:19] ==========================================================
+[2026-11-20 10:38:19] Process PID 5352 found: powershell. Waiting for exit...

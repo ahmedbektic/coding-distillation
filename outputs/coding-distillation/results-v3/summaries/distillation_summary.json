@@ -1,0 +1,177 @@
+{
+  "qwen2.5:7b-instruct-fp16": {
+    "config_a": {
+      "total_problems": 1000,
+      "accepted": 994,
+      "acceptance_rate": 0.994,
+      "total_generation_seconds": 14751.055000000066,
+      "avg_generation_seconds": 14.751055000000067
+    },
+    "config_b": {
+      "total_problems": 1000,
+      "accepted": 624,
+      "pass_rate": 0.624,
+      "rejection_reasons": {
+        "accepted": 624,
+        "wrong_answer": 321,
+        "incompatible_function_signature": 4,
+        "runtime_error": 34,
+        "explanation_rejected": 4,
+        "extraction_error": 4,
+        "cpu_limit": 8,
+        "syntax_error": 1
+      },
+      "code_generation_seconds": 11825.653999999224,
+      "validation_seconds": 2758.523000000234,
+      "explanation_generation_seconds": 8976.958000000232,
+      "max_cpu_seconds": 3.392521,
+      "max_peak_rss_kb": 18560,
+      "infrastructure_failures": 0
+    }
+  },
+  "mistral:7b-instruct-v0.3-fp16": {
+    "config_a": {},
+    "config_b": {
+      "total_problems": 1000,
+      "accepted": 413,
+      "pass_rate": 0.413,
+      "rejection_reasons": {
+        "accepted": 413,
+        "wrong_answer": 430,
+        "runtime_error": 115,
+        "incompatible_function_signature": 9,
+        "extraction_error": 23,
+        "cpu_limit": 6,
+        "explanation_rejected": 1,
+        "memory_limit": 2,
+        "output_limit": 1
+      },
+      "code_generation_seconds": 43988.58499999852,
+      "validation_seconds": 1949.203000000285,
+      "explanation_generation_seconds": 10192.041000000085,
+      "max_cpu_seconds": 3.2210739999999998,
+      "max_peak_rss_kb": 510760,
+      "infrastructure_failures": 0
+    }
+  },
+  "deepseek-coder:6.7b-instruct-fp16": {
+    "config_a": {},
+    "config_b": {
+      "total_problems": 1000,
+      "accepted": 593,
+      "pass_rate": 0.593,
+      "rejection_reasons": {
+        "accepted": 593,
+        "wrong_answer": 309,
+        "runtime_error": 50,
+        "extraction_error": 27,
+        "explanation_rejected": 6,
+        "cpu_limit": 5,
+        "incompatible_function_signature": 9,
+        "generation_error": 1
+      },
+      "code_generation_seconds": 43320.672999999806,
+      "validation_seconds": 1657.8879999998608,
+      "explanation_generation_seconds": 17072.97100000034,
+      "max_cpu_seconds": 3.340331,
+      "max_peak_rss_kb": 17556,
+      "infrastructure_failures": 0
+    }
+  },
+  "codellama:7b-instruct-fp16": {
+    "config_a": {},
+    "config_b": {
+      "total_problems": 1000,
+      "accepted": 376,
+      "pass_rate": 0.376,
+      "rejection_reasons": {
+        "accepted": 376,
+        "runtime_error": 78,
+        "wrong_answer": 465,
+        "extraction_error": 51,
+        "incompatible_function_signature": 13,
+        "cpu_limit": 7,
+        "execution_timeout": 2,
+        "syntax_error": 2,
+        "explanation_rejected": 2,
+        "generation_error": 3,
+        "output_limit": 1
+      },
+      "code_generation_seconds": 45519.226000003575,
+      "validation_seconds": 1666.6409999984025,
+      "explanation_generation_seconds": 8597.185000000609,
+      "max_cpu_seconds": 3.6948649999999996,
+      "max_peak_rss_kb": 412940,
+      "infrastructure_failures": 0
+    }
+  },
+  "llama2:7b-chat-fp16": {
+    "config_a": {},
+    "config_b": {
+      "total_problems": 1000,
+      "accepted": 125,
+      "pass_rate": 0.125,
+      "rejection_reasons": {
+        "wrong_answer": 410,
+        "accepted": 125,
+        "runtime_error": 213,
+        "extraction_error": 225,
+        "incompatible_function_signature": 15,
+        "generation_error": 2,
+        "cpu_limit": 9,
+        "syntax_error": 1
+      },
+      "code_generation_seconds": 49191.20600000059,
+      "validation_seconds": 1365.674999999639,
+      "explanation_generation_seconds": 3208.400999999605,
+      "max_cpu_seconds": 3.2551609999999997,
+      "max_peak_rss_kb": 146732,
+      "infrastructure_failures": 0
+    }
+  },
+  "qwen2.5-coder:7b-instruct-fp16": {
+    "config_a": {},
+    "config_b": {
+      "total_problems": 1000,
+      "accepted": 627,
+      "pass_rate": 0.627,
+      "rejection_reasons": {
+        "accepted": 627,
+        "wrong_answer": 308,
+        "runtime_error": 42,
+        "cpu_limit": 15,
+        "explanation_rejected": 8
+      },
+      "code_generation_seconds": 10939.911000000546,
+      "validation_seconds": 1960.9480000004405,
+      "explanation_generation_seconds": 10908.877999999968,
+      "max_cpu_seconds": 3.125457,
+      "max_peak_rss_kb": 17440,
+      "infrastructure_failures": 0
+    }
+  },
+  "codegemma:7b-instruct-fp16": {
+    "config_a": {},
+    "config_b": {
+      "total_problems": 1000,
+      "accepted": 473,
+      "pass_rate": 0.473,
+      "rejection_reasons": {
+        "accepted": 473,
+        "wrong_answer": 422,
+        "extraction_error": 9,
+        "cpu_limit": 10,
+        "runtime_error": 63,
+        "generation_error": 21,
+        "memory_limit": 1,
+        "explanation_rejected": 1
+      },
+      "code_generation_seconds": 75507.83500000357,
+      "validation_seconds": 1630.7679999993998,
+      "explanation_generation_seconds": 28792.765999999538,
+      "max_cpu_seconds": 3.469098,
+      "max_peak_rss_kb": 513292,
+      "infrastructure_failures": 0
+    }
+  }
+}

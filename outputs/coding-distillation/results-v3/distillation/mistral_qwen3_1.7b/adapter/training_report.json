@@ -1,0 +1,107 @@
+{
+  "teacher": "mistral",
+  "student": "qwen3_1.7b",
+  "model_id": "Qwen/Qwen3-1.7B",
+  "data_path": "data-v3/distillation/unanimous_270/mistral_consensus270_sft.jsonl",
+  "data_stats": {
+    "num_records": 270,
+    "min_tokens": 423,
+    "max_tokens": 1286,
+    "avg_tokens": 660.2
+  },
+  "epochs": 2,
+  "batch_size": 1,
+  "grad_accum": 8,
+  "effective_batch_size": 8,
+  "learning_rate": 0.0001,
+  "max_seq_length": 2048,
+  "lora_r": 16,
+  "lora_alpha": 16,
+  "smoke_steps": 0,
+  "training_steps": 68,
+  "final_loss": 0.7492,
+  "train_duration_seconds": 334.65,
+  "total_duration_seconds": 342.38,
+  "peak_vram_gb": 5.86,
+  "step_losses": [
+    {
+      "step": 5,
+      "epoch": 0.148,
+      "loss": 1.6538814544677733,
+      "learning_rate": 8e-05
+    },
+    {
+      "step": 10,
+      "epoch": 0.296,
+      "loss": 1.1400036811828613,
+      "learning_rate": 9.900862439242719e-05
+    },
+    {
+      "step": 15,
+      "epoch": 0.444,
+      "loss": 0.8439553260803223,
+      "learning_rate": 9.504844339512095e-05
+    },
+    {
+      "step": 20,
+      "epoch": 0.593,
+      "loss": 0.7237497806549072,
+      "learning_rate": 8.83022221559489e-05
+    },
+    {
+      "step": 25,
+      "epoch": 0.741,
+      "loss": 0.7049571514129639,
+      "learning_rate": 7.91871836117395e-05
+    },
+    {
+      "step": 30,
+      "epoch": 0.889,
+      "loss": 0.6500742912292481,
+      "learning_rate": 6.826705121831976e-05
+    },
+    {
+      "step": 35,
+      "epoch": 1.03,
+      "loss": 0.6565502643585205,
+      "learning_rate": 5.621718523237427e-05
+    },
+    {
+      "step": 40,
+      "epoch": 1.178,
+      "loss": 0.5995382308959961,
+      "learning_rate": 4.378281476762576e-05
+    },
+    {
+      "step": 45,
+      "epoch": 1.326,
+      "loss": 0.5801110744476319,
+      "learning_rate": 3.173294878168025e-05
+    },
+    {
+      "step": 50,
+      "epoch": 1.474,
+      "loss": 0.5709990978240966,
+      "learning_rate": 2.0812816388260518e-05
+    },
+    {
+      "step": 55,
+      "epoch": 1.622,
+      "loss": 0.580728816986084,
+      "learning_rate": 1.1697777844051105e-05
+    },
+    {
+      "step": 60,
+      "epoch": 1.77,
+      "loss": 0.5883617401123047,
+      "learning_rate": 4.951556604879048e-06
+    },
+    {
+      "step": 65,
+      "epoch": 1.919,
+      "loss": 0.5794081687927246,
+      "learning_rate": 9.913756075728087e-07
+    }
+  ],
+  "status": "COMPLETED"
+}

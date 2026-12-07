@@ -1,0 +1,22 @@
+{
+  "problems": 1000,
+  "unique_ids": 1000,
+  "all_train": true,
+  "hash_verified": true,
+  "sources": {
+    "codeforces": 575,
+    "hackerearth": 132,
+    "codechef": 47,
+    "codewars": 41,
+    "geeksforgeeks": 66,
+    "aizu": 59,
+    "atcoder": 35,
+    "kattis": 24,
+    "hackerrank": 19,
+    "leetcode": 2
+  },
+  "callable_problems": 43,
+  "test_cases": 76905,
+  "algorithm_tags": 34,
+  "revision": "d593ed0a2becbbc952230bb89be09189bf1056dc"
+}

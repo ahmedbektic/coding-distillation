@@ -1,0 +1,73 @@
+{
+  "qwen2.5:7b-instruct-fp16": {
+    "common_problems": 1000,
+    "solved": 0,
+    "states": {
+      "rejected": 2,
+      "pending": 998
+    },
+    "solved_by_difficulty": {},
+    "test_status_counts": {
+      "wrong_answer": 145,
+      "container_timeout": 15,
+      "runtime_error": 1
+    },
+    "max_case_cpu_seconds": 0.063426,
+    "max_case_peak_rss_kb": 11760
+  },
+  "mistral:7b-instruct-v0.3-fp16": {
+    "common_problems": 1000,
+    "solved": 0,
+    "states": {
+      "pending": 1000
+    },
+    "solved_by_difficulty": {},
+    "test_status_counts": {},
+    "max_case_cpu_seconds": 0,
+    "max_case_peak_rss_kb": 0
+  },
+  "deepseek-coder:6.7b-instruct-fp16": {
+    "common_problems": 1000,
+    "solved": 0,
+    "states": {
+      "pending": 1000
+    },
+    "solved_by_difficulty": {},
+    "test_status_counts": {},
+    "max_case_cpu_seconds": 0,
+    "max_case_peak_rss_kb": 0
+  },
+  "orca2:7b-fp16": {
+    "common_problems": 1000,
+    "solved": 0,
+    "states": {
+      "pending": 1000
+    },
+    "solved_by_difficulty": {},
+    "test_status_counts": {},
+    "max_case_cpu_seconds": 0,
+    "max_case_peak_rss_kb": 0
+  },
+  "codellama:7b-instruct-fp16": {
+    "common_problems": 1000,
+    "solved": 0,
+    "states": {
+      "pending": 1000
+    },
+    "solved_by_difficulty": {},
+    "test_status_counts": {},
+    "max_case_cpu_seconds": 0,
+    "max_case_peak_rss_kb": 0
+  },
+  "llama2:7b-chat-fp16": {
+    "common_problems": 1000,
+    "solved": 0,
+    "states": {
+      "pending": 1000
+    },
+    "solved_by_difficulty": {},
+    "test_status_counts": {},
+    "max_case_cpu_seconds": 0,
+    "max_case_peak_rss_kb": 0
+  }
+}

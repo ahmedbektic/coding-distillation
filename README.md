@@ -122,5 +122,27 @@ python -m src.pipeline_v2 --config config-v3.yaml run-consensus-retries --max-at
 
 ---
 
-## 4. License
+## 4. Reproducibility Artifacts & Related Links
+
+All lightweight datasets, training metadata, export configurations, consensus summaries, and logs needed to reproduce the distillation experiments in our CSCI 4845/5845 final report are tracked in this repository (binary `.gguf` / `.safetensors` weights are excluded due to GitHub file size limits and hosted separately on Ollama):
+
+* **Frozen 1,000-problem corpus (`seed=1729`)**:
+  * `outputs/coding-distillation/data-v3/problems/verified_corpus.jsonl` (`678` Codewars + `322` MBPP, excluding Codeforces & LeetCode)
+  * `outputs/coding-distillation/data-v3/problems/corpus_manifest.json`
+* **Verified teacher solutions & provenance (Configuration B)**:
+  * `outputs/coding-distillation/data-v3/verified/*_config_b.jsonl` and `*.provenance.jsonl`
+  * Consensus & summary reports: `outputs/coding-distillation/results-v3/summaries/` (`consensus_summary.{json,md}`, `distillation_summary.{json,md}`)
+* **Unanimous 270-problem teacher-specific SFT training datasets (`138` Codewars + `132` MBPP)**:
+  * `outputs/coding-distillation/data-v3/distillation/unanimous_270/*_consensus270_sft.jsonl`
+  * `outputs/coding-distillation/data-v3/distillation/unanimous_270/unanimous_270_pids.json`
+* **24-run LoRA fine-tuning & post-training GGUF quantization (`Qwen3.5-4B`, `Falcon3-3B`, `Qwen3-1.7B`, `Falcon3-1B`)**:
+  * Training & export code: `outputs/coding-distillation/src/train_multi_distill.py`, `outputs/coding-distillation/src/export_multi_distill.py`, and `outputs/coding-distillation/scripts/`
+  * Per-run artifacts: `outputs/coding-distillation/results-v3/distillation/<teacher>_<student>/adapter/{training_report.json, adapter_config.json, chat_template.jinja}` and `gguf/{Modelfile.*, export_report.json}`
+  * Master logs & aggregate status: `outputs/coding-distillation/results-v3/distillation/{comprehensive_distillation_summary.json, master_distillation_status.json}` and `outputs/coding-distillation/results-v3/logs/`
+* **Hosted GGUF/Ollama checkpoints**: [`https://ollama.com/iue42`](https://ollama.com/iue42) (upload manifest in `upload_progress.json`)
+* **Downstream Codeforces evaluation harness & final paper results (12,636 runs across 78 models)**: [`https://github.com/amalladi017/NLP_Project_AAArdvark`](https://github.com/amalladi017/NLP_Project_AAArdvark)
+
+---
+
+## 5. License
 MIT License.

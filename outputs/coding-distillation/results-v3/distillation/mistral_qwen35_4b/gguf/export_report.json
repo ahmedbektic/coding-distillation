@@ -1,0 +1,54 @@
+{
+  "teacher": "mistral",
+  "student": "qwen35_4b",
+  "models": {
+    "distill-mistral-qwen35_4b:f16": {
+      "gguf": "results-v3/distillation/mistral_qwen35_4b/gguf/distill-mistral-qwen35_4b-f16.gguf",
+      "modelfile": "results-v3/distillation/mistral_qwen35_4b/gguf/Modelfile.distill-mistral-qwen35_4b-f16",
+      "size_gb": 7.846,
+      "tier": "Tier 2 (4B)",
+      "type": "Pure Distillation (FP16 Student)"
+    },
+    "distill-mistral-qwen35-4b:q8_0": {
+      "gguf": "results-v3/distillation/mistral_qwen35_4b/gguf/distill-mistral-qwen35_4b-q8_0.gguf",
+      "modelfile": "results-v3/distillation/mistral_qwen35_4b/gguf/Modelfile.distill-mistral-qwen35_4b-q8_0",
+      "size_gb": 4.175,
+      "tier": "Tier 4 (2B Footprint)",
+      "type": "Hybrid (4B Distilled + Q8_0 Quantized)"
+    },
+    "distill-mistral-qwen35-4b:q4_k_m": {
+      "gguf": "results-v3/distillation/mistral_qwen35_4b/gguf/distill-mistral-qwen35_4b-q4_k_m.gguf",
+      "modelfile": "results-v3/distillation/mistral_qwen35_4b/gguf/Modelfile.distill-mistral-qwen35_4b-q4_k_m",
+      "size_gb": 2.523,
+      "tier": "Tier 5 (1B Footprint)",
+      "type": "Hybrid (4B Distilled + Q4_K_M Quantized)"
+    }
+  },
+  "merge": {
+    "merged_dir": "results-v3/distillation/mistral_qwen35_4b/merged_16bit",
+    "merge_seconds": 93.02,
+    "safetensors_files": [
+      "model.safetensors"
+    ],
+    "total_size_gb": 7.853
+  },
+  "f16": {
+    "gguf_path": "results-v3/distillation/mistral_qwen35_4b/gguf/distill-mistral-qwen35_4b-f16.gguf",
+    "outtype": "f16",
+    "size_gb": 7.846,
+    "seconds": 99.84
+  },
+  "q8_0": {
+    "gguf_path": "results-v3/distillation/mistral_qwen35_4b/gguf/distill-mistral-qwen35_4b-q8_0.gguf",
+    "quant_type": "Q8_0",
+    "size_gb": 4.175,
+    "seconds": 84.26
+  },
+  "q4_k_m": {
+    "gguf_path": "results-v3/distillation/mistral_qwen35_4b/gguf/distill-mistral-qwen35_4b-q4_k_m.gguf",
+    "quant_type": "Q4_K_M",
+    "size_gb": 2.523,
+    "seconds": 143.49
+  },
+  "total_export_seconds": 420.99
+}

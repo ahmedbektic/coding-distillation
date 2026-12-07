@@ -1,0 +1,32 @@
+test_callable (test_docker.DockerTests.test_callable) ... ok
+test_cpu (test_docker.DockerTests.test_cpu) ... ok
+test_memory_bomb (test_docker.DockerTests.test_memory_bomb) ... ok
+test_network (test_docker.DockerTests.test_network) ... ok
+test_output_bomb (test_docker.DockerTests.test_output_bomb) ... ok
+test_privilege_and_filesystem (test_docker.DockerTests.test_privilege_and_filesystem) ... ok
+test_stdio (test_docker.DockerTests.test_stdio) ... ok
+test_timeout (test_docker.DockerTests.test_timeout) ... ok
+test_wrong_answer (test_docker.DockerTests.test_wrong_answer) ... ok
+test_bounded_retries_preserve_all_attempts (test_pipeline.Tests.test_bounded_retries_preserve_all_attempts) ... WARNING:root:teacher 3d0abba07f attempt 1: offline
+WARNING:root:teacher 3d0abba07f attempt 2: offline
+WARNING:root:teacher 3d0abba07f attempt 3: offline
+ok
+test_checkpoint_resume_and_export (test_pipeline.Tests.test_checkpoint_resume_and_export) ... ok
+test_compare_is_not_permissive (test_pipeline.Tests.test_compare_is_not_permissive) ... ok
+test_extract_does_not_execute (test_pipeline.Tests.test_extract_does_not_execute) ... ok
+test_extract_keeps_entrypoint (test_pipeline.Tests.test_extract_keeps_entrypoint) ... ok
+test_extract_rejects_ambiguous_or_prose (test_pipeline.Tests.test_extract_rejects_ambiguous_or_prose) ... ok
+test_no_tests_rejected (test_pipeline.Tests.test_no_tests_rejected) ... ok
+test_prepare_manifest_and_drift (test_pipeline.Tests.test_prepare_manifest_and_drift) ... ok
+test_real_taco_tags_and_output_envelope (test_pipeline.Tests.test_real_taco_tags_and_output_envelope) ... ok
+test_sandbox_flags (test_pipeline.Tests.test_sandbox_flags) ... ok
+test_selection_reproducible (test_pipeline.Tests.test_selection_reproducible) ... ok
+test_train_dedup_and_eval_exclusion (test_pipeline.Tests.test_train_dedup_and_eval_exclusion) ... ok
+test_truncation_not_exported (test_pipeline.Tests.test_truncation_not_exported) ... ok
+test_unsupported_problem_types (test_pipeline.Tests.test_unsupported_problem_types) ... ok
+test_unsupported_stdio_rejected (test_pipeline.Tests.test_unsupported_stdio_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 46.002s
+
+OK

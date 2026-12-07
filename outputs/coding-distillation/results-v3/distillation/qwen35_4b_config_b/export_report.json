@@ -1,0 +1,10 @@
+{
+  "gguf": {
+    "gguf_file": "results-v3/distillation/qwen35_4b_config_b/gguf/qwen3.5-4b-distilled-config-b-f16.gguf",
+    "outtype": "f16",
+    "ollama_compat_unfused": true,
+    "gguf_size_gb": 8.07,
+    "modelfile": "results-v3/distillation/qwen35_4b_config_b/gguf/Modelfile",
+    "convert_seconds": 101.0
+  }
+}

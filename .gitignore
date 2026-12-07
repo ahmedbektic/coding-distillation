@@ -10,25 +10,40 @@ __pycache__/
 unsloth_compiled_cache/
 
 # Logs and runtime locks
-*.log
 *.lock
 .pipeline.lock
+archive/v1/logs/
+**/data/raw/
+**/data-v2/raw/
+**/results-v2/logs/
 
-# Legacy data directories
-**/data/
-**/data-v2/
-
-# Data directories (raw execution traces, intermediate outputs, distillation sets)
+# Legacy data directories and multi-hundred-MB raw corpora
+**/data/problems/
+**/data-v2/problems/
 **/raw/
-**/verified/
-**/distillation/
 **/archive/
 **/scratch/
-
-# Results and logs
-**/results/
+**/reference-sources/
+**/data-v2/
 **/results-v2/
-**/results-v3/
+
+# Large model weights, tokenizers, and training checkpoints (too large for GitHub)
+*.gguf
+*.safetensors
+tokenizer.json
+**/merged_16bit/
+**/checkpoint-*/
+**/.cache/
+
+# Empty / unused config_a traces
+**/*_config_a.jsonl
+**/*_config_a.provenance.jsonl
+**/*_backup.jsonl
+
+# Local root scratch files
+table_snippet.md
+test_check.py
+test_queue.py
 
 # OS and IDE files
 .DS_Store

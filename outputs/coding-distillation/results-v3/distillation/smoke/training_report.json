@@ -1,0 +1,191 @@
+{
+  "model_name": "Qwen/Qwen3.5-4B",
+  "dataset_path": "data-v3/distillation/qwen2.5_7b_config_b_sft.jsonl",
+  "dataset_stats": {
+    "num_examples": 606,
+    "max_seq_length": 2048,
+    "truncated_examples": 0,
+    "min_tokens": 419,
+    "median_tokens": 665,
+    "mean_tokens": 718.59,
+    "max_tokens": 1862,
+    "total_tokens_per_epoch": 435466,
+    "total_completion_tokens_per_epoch": 249388
+  },
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "compute_capability": "12.0",
+    "total_vram_gb": 15.928,
+    "bf16_supported": true
+  },
+  "training_config": {
+    "precision": "bf16_lora_no_4bit",
+    "lora_r": 16,
+    "lora_alpha": 16,
+    "lora_dropout": 0.0,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "vision_frozen": true,
+    "total_params": 4560499200,
+    "trainable_params": 21233664,
+    "trainable_pct": 0.4656,
+    "learning_rate": 0.0001,
+    "lr_scheduler_type": "cosine",
+    "warmup_steps": 1,
+    "optim": "adamw_torch_fused",
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 8,
+    "effective_batch_size": 8,
+    "gradient_checkpointing": "unsloth",
+    "max_seq_length": 2048,
+    "num_train_epochs": 2.0,
+    "max_steps": 8,
+    "seed": 42,
+    "completion_only_loss": true,
+    "chat_template_enable_thinking": false,
+    "save_steps": 4
+  },
+  "mask_verification": {
+    "sample_total_tokens": 999,
+    "sample_masked_prompt_tokens": 392,
+    "sample_unmasked_completion_tokens": 606,
+    "masked_prefix_tail": "0) # must throw an error\n```<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "unmasked_target_head": "1. **Algorithm selection and overall approach**: The solution uses a straightforward mathematical approach to determine ",
+    "unmasked_target_tail": "ents}. Maximum is {max_presents}\")\n    \n    return total_reindeers\n```<|im_end|>"
+  },
+  "gradient_verification": {
+    "checked_at_step": 1,
+    "lora_params_with_grad": 256,
+    "lora_params_with_nonzero_grad": 128,
+    "all_lora_grads_finite": true,
+    "max_abs_lora_grad": 0.017448,
+    "vision_params_with_grad": 0
+  },
+  "results": {
+    "global_steps": 8,
+    "train_loss": 0.671996,
+    "initial_step_loss": 0.686335,
+    "final_step_loss": 0.616317,
+    "model_load_seconds": 16.39,
+    "train_wall_seconds": 128.2,
+    "train_wall_minutes": 2.14,
+    "approx_tokens_processed": 45990,
+    "approx_tokens_per_second": 358.74,
+    "mean_steady_step_seconds": 4.653,
+    "estimated_full_2epoch_steps": 152,
+    "estimated_full_2epoch_seconds": 794.5,
+    "estimated_full_2epoch_minutes": 13.24,
+    "peak_vram_allocated_gb": 9.118,
+    "peak_vram_reserved_gb": 9.256,
+    "checkpoints": [
+      "results-v3/distillation/smoke/checkpoint-4",
+      "results-v3/distillation/smoke/checkpoint-8"
+    ],
+    "saved_adapter_dir": null
+  },
+  "step_logs": [
+    {
+      "step": 1,
+      "epoch": 0.0132,
+      "loss": 0.686335,
+      "grad_norm": 0.542432,
+      "learning_rate": 0.0,
+      "step_wall_seconds": 91.895,
+      "elapsed_seconds": 91.89,
+      "vram_allocated_gb": 8.769,
+      "vram_peak_allocated_gb": 8.974,
+      "vram_peak_reserved_gb": 9.199
+    },
+    {
+      "step": 2,
+      "epoch": 0.0264,
+      "loss": 0.827873,
+      "grad_norm": 0.538917,
+      "learning_rate": 0.0001,
+      "step_wall_seconds": 4.212,
+      "elapsed_seconds": 96.11,
+      "vram_allocated_gb": 8.769,
+      "vram_peak_allocated_gb": 9.086,
+      "vram_peak_reserved_gb": 9.199
+    },
+    {
+      "step": 3,
+      "epoch": 0.0396,
+      "loss": 0.735703,
+      "grad_norm": 0.447677,
+      "learning_rate": 9.504844339512095e-05,
+      "step_wall_seconds": 4.05,
+      "elapsed_seconds": 100.16,
+      "vram_allocated_gb": 8.769,
+      "vram_peak_allocated_gb": 9.086,
+      "vram_peak_reserved_gb": 9.199
+    },
+    {
+      "step": 4,
+      "epoch": 0.0528,
+      "loss": 0.696331,
+      "grad_norm": 0.352425,
+      "learning_rate": 8.117449009293668e-05,
+      "step_wall_seconds": 3.729,
+      "elapsed_seconds": 103.89,
+      "vram_allocated_gb": 8.769,
+      "vram_peak_allocated_gb": 9.086,
+      "vram_peak_reserved_gb": 9.199
+    },
+    {
+      "step": 5,
+      "epoch": 0.066,
+      "loss": 0.614048,
+      "grad_norm": 0.284602,
+      "learning_rate": 6.112604669781572e-05,
+      "step_wall_seconds": 7.264,
+      "elapsed_seconds": 111.15,
+      "vram_allocated_gb": 8.77,
+      "vram_peak_allocated_gb": 9.103,
+      "vram_peak_reserved_gb": 9.219
+    },
+    {
+      "step": 6,
+      "epoch": 0.0792,
+      "loss": 0.631102,
+      "grad_norm": 0.284465,
+      "learning_rate": 3.887395330218429e-05,
+      "step_wall_seconds": 4.034,
+      "elapsed_seconds": 115.18,
+      "vram_allocated_gb": 8.77,
+      "vram_peak_allocated_gb": 9.103,
+      "vram_peak_reserved_gb": 9.219
+    },
+    {
+      "step": 7,
+      "epoch": 0.0924,
+      "loss": 0.568257,
+      "grad_norm": 0.270275,
+      "learning_rate": 1.8825509907063327e-05,
+      "step_wall_seconds": 5.139,
+      "elapsed_seconds": 120.32,
+      "vram_allocated_gb": 8.77,
+      "vram_peak_allocated_gb": 9.118,
+      "vram_peak_reserved_gb": 9.256
+    },
+    {
+      "step": 8,
+      "epoch": 0.1056,
+      "loss": 0.616317,
+      "grad_norm": 0.314393,
+      "learning_rate": 4.951556604879048e-06,
+      "step_wall_seconds": 3.704,
+      "elapsed_seconds": 124.03,
+      "vram_allocated_gb": 8.77,
+      "vram_peak_allocated_gb": 9.118,
+      "vram_peak_reserved_gb": 9.256
+    }
+  ]
+}

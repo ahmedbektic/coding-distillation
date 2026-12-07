@@ -1,0 +1,311 @@
+[2026-11-26 20:45:38] === Ollama Distilled Models Upload Orchestrator Started ===
+[2026-11-26 20:45:39] Discovered 42 local models starting with 'distill-'.
+[2026-11-26 20:45:39] Upload queue prepared with 42 models sorted by size ascending.
+[2026-11-26 20:45:39] 
+[1/42] Processing: distill-codellama-falcon3-3b:q6_k (2.47 GB) -> iue42/distill-codellama-falcon3-3b:q6_k
+[2026-11-26 20:45:45] Remote repository iue42/distill-codellama-falcon3-3b already contains tag 'q6_k'. Marking uploaded.
+[2026-11-26 20:45:45] 
+[2/42] Processing: distill-mistral-falcon3-3b:q6_k (2.47 GB) -> iue42/distill-mistral-falcon3-3b:q6_k
+[2026-11-26 20:45:47] Detected ongoing push process for iue42/distill-mistral-falcon3-3b:q6_k. Monitoring...
+[2026-11-26 20:46:54] === Ollama Distilled Models Upload Orchestrator Started ===
+[2026-11-26 20:46:56] Discovered 42 local models starting with 'distill-'.
+[2026-11-26 20:46:56] Upload queue prepared with 42 models sorted by size ascending.
+[2026-11-26 20:46:56] 
+[1/42] Processing: distill-codellama-falcon3-3b:q6_k (2.47 GB) -> iue42/distill-codellama-falcon3-3b:q6_k
+[2026-11-26 20:46:57] Already uploaded and verified on remote: iue42/distill-codellama-falcon3-3b:q6_k. Skipping.
+[2026-11-26 20:46:57] 
+[2/42] Processing: distill-mistral-falcon3-3b:q6_k (2.47 GB) -> iue42/distill-mistral-falcon3-3b:q6_k
+[2026-11-26 20:46:58] Creating local tag alias: ollama cp distill-mistral-falcon3-3b:q6_k iue42/distill-mistral-falcon3-3b:q6_k
+[2026-11-26 20:46:58] Upload attempt 1/3 for iue42/distill-mistral-falcon3-3b:q6_k...
+[2026-11-26 20:46:58] Executing: ollama push iue42/distill-mistral-falcon3-3b:q6_k
+[2026-11-26 20:51:42] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 20:51:47] SUCCESS: Verified iue42/distill-mistral-falcon3-3b:q6_k is live on registry!
+[2026-11-26 20:51:47] 
+[3/42] Processing: distill-codegemma-falcon3-3b:q6_k (2.47 GB) -> iue42/distill-codegemma-falcon3-3b:q6_k
+[2026-11-26 20:51:47] Creating local tag alias: ollama cp distill-codegemma-falcon3-3b:q6_k iue42/distill-codegemma-falcon3-3b:q6_k
+[2026-11-26 20:51:48] Upload attempt 1/3 for iue42/distill-codegemma-falcon3-3b:q6_k...
+[2026-11-26 20:51:48] Executing: ollama push iue42/distill-codegemma-falcon3-3b:q6_k
+[2026-11-26 20:56:16] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 20:56:19] SUCCESS: Verified iue42/distill-codegemma-falcon3-3b:q6_k is live on registry!
+[2026-11-26 20:56:19] 
+[4/42] Processing: distill-deepseek-falcon3-3b:q6_k (2.47 GB) -> iue42/distill-deepseek-falcon3-3b:q6_k
+[2026-11-26 20:56:20] Creating local tag alias: ollama cp distill-deepseek-falcon3-3b:q6_k iue42/distill-deepseek-falcon3-3b:q6_k
+[2026-11-26 20:56:20] Upload attempt 1/3 for iue42/distill-deepseek-falcon3-3b:q6_k...
+[2026-11-26 20:56:20] Executing: ollama push iue42/distill-deepseek-falcon3-3b:q6_k
+[2026-11-26 21:00:29] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 21:00:32] SUCCESS: Verified iue42/distill-deepseek-falcon3-3b:q6_k is live on registry!
+[2026-11-26 21:00:32] 
+[5/42] Processing: distill-qwencoder-falcon3-3b:q6_k (2.47 GB) -> iue42/distill-qwencoder-falcon3-3b:q6_k
+[2026-11-26 21:00:33] Creating local tag alias: ollama cp distill-qwencoder-falcon3-3b:q6_k iue42/distill-qwencoder-falcon3-3b:q6_k
+[2026-11-26 21:00:33] Upload attempt 1/3 for iue42/distill-qwencoder-falcon3-3b:q6_k...
+[2026-11-26 21:00:33] Executing: ollama push iue42/distill-qwencoder-falcon3-3b:q6_k
+[2026-11-26 21:04:25] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 21:04:28] SUCCESS: Verified iue42/distill-qwencoder-falcon3-3b:q6_k is live on registry!
+[2026-11-26 21:04:28] 
+[6/42] Processing: distill-qwen25-falcon3-3b:q6_k (2.47 GB) -> iue42/distill-qwen25-falcon3-3b:q6_k
+[2026-11-26 21:04:28] Creating local tag alias: ollama cp distill-qwen25-falcon3-3b:q6_k iue42/distill-qwen25-falcon3-3b:q6_k
+[2026-11-26 21:04:28] Upload attempt 1/3 for iue42/distill-qwen25-falcon3-3b:q6_k...
+[2026-11-26 21:04:28] Executing: ollama push iue42/distill-qwen25-falcon3-3b:q6_k
+[2026-11-26 21:08:08] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 21:08:11] Waiting 5s for registry tag indexing...
+[2026-11-26 21:08:16] SUCCESS: Verified iue42/distill-qwen25-falcon3-3b:q6_k on second check!
+[2026-11-26 21:08:16] 
+[7/42] Processing: distill-codellama-qwen35-4b:q4_k_m (2.52 GB) -> iue42/distill-codellama-qwen35-4b:q4_k_m
+[2026-11-26 21:08:17] Creating local tag alias: ollama cp distill-codellama-qwen35-4b:q4_k_m iue42/distill-codellama-qwen35-4b:q4_k_m
+[2026-11-26 21:08:17] Upload attempt 1/3 for iue42/distill-codellama-qwen35-4b:q4_k_m...
+[2026-11-26 21:08:17] Executing: ollama push iue42/distill-codellama-qwen35-4b:q4_k_m
+[2026-11-26 21:12:06] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 21:12:09] SUCCESS: Verified iue42/distill-codellama-qwen35-4b:q4_k_m is live on registry!
+[2026-11-26 21:12:09] 
+[8/42] Processing: distill-mistral-qwen35-4b:q4_k_m (2.52 GB) -> iue42/distill-mistral-qwen35-4b:q4_k_m
+[2026-11-26 21:12:10] Creating local tag alias: ollama cp distill-mistral-qwen35-4b:q4_k_m iue42/distill-mistral-qwen35-4b:q4_k_m
+[2026-11-26 21:12:10] Upload attempt 1/3 for iue42/distill-mistral-qwen35-4b:q4_k_m...
+[2026-11-26 21:12:10] Executing: ollama push iue42/distill-mistral-qwen35-4b:q4_k_m
+[2026-11-26 21:15:49] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 21:15:53] SUCCESS: Verified iue42/distill-mistral-qwen35-4b:q4_k_m is live on registry!
+[2026-11-26 21:15:53] 
+[9/42] Processing: distill-codegemma-qwen35-4b:q4_k_m (2.52 GB) -> iue42/distill-codegemma-qwen35-4b:q4_k_m
+[2026-11-26 21:15:53] Creating local tag alias: ollama cp distill-codegemma-qwen35-4b:q4_k_m iue42/distill-codegemma-qwen35-4b:q4_k_m
+[2026-11-26 21:15:53] Upload attempt 1/3 for iue42/distill-codegemma-qwen35-4b:q4_k_m...
+[2026-11-26 21:15:53] Executing: ollama push iue42/distill-codegemma-qwen35-4b:q4_k_m
+[2026-11-26 21:19:48] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 21:19:51] SUCCESS: Verified iue42/distill-codegemma-qwen35-4b:q4_k_m is live on registry!
+[2026-11-26 21:19:51] 
+[10/42] Processing: distill-deepseek-qwen35-4b:q4_k_m (2.52 GB) -> iue42/distill-deepseek-qwen35-4b:q4_k_m
+[2026-11-26 21:19:51] Creating local tag alias: ollama cp distill-deepseek-qwen35-4b:q4_k_m iue42/distill-deepseek-qwen35-4b:q4_k_m
+[2026-11-26 21:19:51] Upload attempt 1/3 for iue42/distill-deepseek-qwen35-4b:q4_k_m...
+[2026-11-26 21:19:51] Executing: ollama push iue42/distill-deepseek-qwen35-4b:q4_k_m
+[2026-11-26 21:23:31] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 21:23:34] SUCCESS: Verified iue42/distill-deepseek-qwen35-4b:q4_k_m is live on registry!
+[2026-11-26 21:23:34] 
+[11/42] Processing: distill-qwencoder-qwen35-4b:q4_k_m (2.52 GB) -> iue42/distill-qwencoder-qwen35-4b:q4_k_m
+[2026-11-26 21:23:34] Creating local tag alias: ollama cp distill-qwencoder-qwen35-4b:q4_k_m iue42/distill-qwencoder-qwen35-4b:q4_k_m
+[2026-11-26 21:23:35] Upload attempt 1/3 for iue42/distill-qwencoder-qwen35-4b:q4_k_m...
+[2026-11-26 21:23:35] Executing: ollama push iue42/distill-qwencoder-qwen35-4b:q4_k_m
+[2026-11-26 21:27:22] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 21:27:25] SUCCESS: Verified iue42/distill-qwencoder-qwen35-4b:q4_k_m is live on registry!
+[2026-11-26 21:27:25] 
+[12/42] Processing: distill-qwen25-qwen35-4b:q4_k_m (2.52 GB) -> iue42/distill-qwen25-qwen35-4b:q4_k_m
+[2026-11-26 21:27:26] Creating local tag alias: ollama cp distill-qwen25-qwen35-4b:q4_k_m iue42/distill-qwen25-qwen35-4b:q4_k_m
+[2026-11-26 21:27:26] Upload attempt 1/3 for iue42/distill-qwen25-qwen35-4b:q4_k_m...
+[2026-11-26 21:27:26] Executing: ollama push iue42/distill-qwen25-qwen35-4b:q4_k_m
+[2026-11-26 21:31:18] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 21:31:21] SUCCESS: Verified iue42/distill-qwen25-qwen35-4b:q4_k_m is live on registry!
+[2026-11-26 21:31:21] 
+[13/42] Processing: distill-qwen25-falcon3_1b:f16 (3.11 GB) -> iue42/distill-qwen25-falcon3-1b:f16
+[2026-11-26 21:31:22] Creating local tag alias: ollama cp distill-qwen25-falcon3_1b:f16 iue42/distill-qwen25-falcon3-1b:f16
+[2026-11-26 21:31:22] Upload attempt 1/3 for iue42/distill-qwen25-falcon3-1b:f16...
+[2026-11-26 21:31:22] Executing: ollama push iue42/distill-qwen25-falcon3-1b:f16
+[2026-11-26 21:36:05] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 21:36:08] SUCCESS: Verified iue42/distill-qwen25-falcon3-1b:f16 is live on registry!
+[2026-11-26 21:36:08] 
+[14/42] Processing: distill-codellama-falcon3_1b:f16 (3.11 GB) -> iue42/distill-codellama-falcon3-1b:f16
+[2026-11-26 21:36:09] Creating local tag alias: ollama cp distill-codellama-falcon3_1b:f16 iue42/distill-codellama-falcon3-1b:f16
+[2026-11-26 21:36:09] Upload attempt 1/3 for iue42/distill-codellama-falcon3-1b:f16...
+[2026-11-26 21:36:09] Executing: ollama push iue42/distill-codellama-falcon3-1b:f16
+[2026-11-26 21:41:01] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 21:41:05] SUCCESS: Verified iue42/distill-codellama-falcon3-1b:f16 is live on registry!
+[2026-11-26 21:41:05] 
+[15/42] Processing: distill-mistral-falcon3_1b:f16 (3.11 GB) -> iue42/distill-mistral-falcon3-1b:f16
+[2026-11-26 21:41:05] Creating local tag alias: ollama cp distill-mistral-falcon3_1b:f16 iue42/distill-mistral-falcon3-1b:f16
+[2026-11-26 21:41:05] Upload attempt 1/3 for iue42/distill-mistral-falcon3-1b:f16...
+[2026-11-26 21:41:05] Executing: ollama push iue42/distill-mistral-falcon3-1b:f16
+[2026-11-26 21:45:45] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 21:45:48] SUCCESS: Verified iue42/distill-mistral-falcon3-1b:f16 is live on registry!
+[2026-11-26 21:45:48] 
+[16/42] Processing: distill-codegemma-falcon3_1b:f16 (3.11 GB) -> iue42/distill-codegemma-falcon3-1b:f16
+[2026-11-26 21:45:48] Creating local tag alias: ollama cp distill-codegemma-falcon3_1b:f16 iue42/distill-codegemma-falcon3-1b:f16
+[2026-11-26 21:45:48] Upload attempt 1/3 for iue42/distill-codegemma-falcon3-1b:f16...
+[2026-11-26 21:45:48] Executing: ollama push iue42/distill-codegemma-falcon3-1b:f16
+[2026-11-26 21:50:36] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 21:50:40] SUCCESS: Verified iue42/distill-codegemma-falcon3-1b:f16 is live on registry!
+[2026-11-26 21:50:40] 
+[17/42] Processing: distill-deepseek-falcon3_1b:f16 (3.11 GB) -> iue42/distill-deepseek-falcon3-1b:f16
+[2026-11-26 21:50:40] Creating local tag alias: ollama cp distill-deepseek-falcon3_1b:f16 iue42/distill-deepseek-falcon3-1b:f16
+[2026-11-26 21:50:40] Upload attempt 1/3 for iue42/distill-deepseek-falcon3-1b:f16...
+[2026-11-26 21:50:40] Executing: ollama push iue42/distill-deepseek-falcon3-1b:f16
+[2026-11-26 21:55:19] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 21:55:22] SUCCESS: Verified iue42/distill-deepseek-falcon3-1b:f16 is live on registry!
+[2026-11-26 21:55:22] 
+[18/42] Processing: distill-qwencoder-falcon3_1b:f16 (3.11 GB) -> iue42/distill-qwencoder-falcon3-1b:f16
+[2026-11-26 21:55:22] Creating local tag alias: ollama cp distill-qwencoder-falcon3_1b:f16 iue42/distill-qwencoder-falcon3-1b:f16
+[2026-11-26 21:55:22] Upload attempt 1/3 for iue42/distill-qwencoder-falcon3-1b:f16...
+[2026-11-26 21:55:22] Executing: ollama push iue42/distill-qwencoder-falcon3-1b:f16
+[2026-11-26 22:00:09] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 22:00:13] SUCCESS: Verified iue42/distill-qwencoder-falcon3-1b:f16 is live on registry!
+[2026-11-26 22:00:13] 
+[19/42] Processing: distill-codellama-qwen3_1.7b:f16 (3.21 GB) -> iue42/distill-codellama-qwen3-1.7b:f16
+[2026-11-26 22:00:13] Creating local tag alias: ollama cp distill-codellama-qwen3_1.7b:f16 iue42/distill-codellama-qwen3-1.7b:f16
+[2026-11-26 22:00:13] Upload attempt 1/3 for iue42/distill-codellama-qwen3-1.7b:f16...
+[2026-11-26 22:00:13] Executing: ollama push iue42/distill-codellama-qwen3-1.7b:f16
+[2026-11-26 22:04:59] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 22:05:02] SUCCESS: Verified iue42/distill-codellama-qwen3-1.7b:f16 is live on registry!
+[2026-11-26 22:05:02] 
+[20/42] Processing: distill-mistral-qwen3_1.7b:f16 (3.21 GB) -> iue42/distill-mistral-qwen3-1.7b:f16
+[2026-11-26 22:05:02] Creating local tag alias: ollama cp distill-mistral-qwen3_1.7b:f16 iue42/distill-mistral-qwen3-1.7b:f16
+[2026-11-26 22:05:02] Upload attempt 1/3 for iue42/distill-mistral-qwen3-1.7b:f16...
+[2026-11-26 22:05:02] Executing: ollama push iue42/distill-mistral-qwen3-1.7b:f16
+[2026-11-26 22:09:56] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 22:10:00] SUCCESS: Verified iue42/distill-mistral-qwen3-1.7b:f16 is live on registry!
+[2026-11-26 22:10:00] 
+[21/42] Processing: distill-codegemma-qwen3_1.7b:f16 (3.21 GB) -> iue42/distill-codegemma-qwen3-1.7b:f16
+[2026-11-26 22:10:00] Creating local tag alias: ollama cp distill-codegemma-qwen3_1.7b:f16 iue42/distill-codegemma-qwen3-1.7b:f16
+[2026-11-26 22:10:00] Upload attempt 1/3 for iue42/distill-codegemma-qwen3-1.7b:f16...
+[2026-11-26 22:10:00] Executing: ollama push iue42/distill-codegemma-qwen3-1.7b:f16
+[2026-11-26 22:14:50] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 22:14:53] Waiting 5s for registry tag indexing...
+[2026-11-26 22:14:59] SUCCESS: Verified iue42/distill-codegemma-qwen3-1.7b:f16 on second check!
+[2026-11-26 22:14:59] 
+[22/42] Processing: distill-deepseek-qwen3_1.7b:f16 (3.21 GB) -> iue42/distill-deepseek-qwen3-1.7b:f16
+[2026-11-26 22:14:59] Creating local tag alias: ollama cp distill-deepseek-qwen3_1.7b:f16 iue42/distill-deepseek-qwen3-1.7b:f16
+[2026-11-26 22:15:00] Upload attempt 1/3 for iue42/distill-deepseek-qwen3-1.7b:f16...
+[2026-11-26 22:15:00] Executing: ollama push iue42/distill-deepseek-qwen3-1.7b:f16
+[2026-11-26 22:20:55] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 22:20:59] SUCCESS: Verified iue42/distill-deepseek-qwen3-1.7b:f16 is live on registry!
+[2026-11-26 22:20:59] 
+[23/42] Processing: distill-qwencoder-qwen3_1.7b:f16 (3.21 GB) -> iue42/distill-qwencoder-qwen3-1.7b:f16
+[2026-11-26 22:20:59] Creating local tag alias: ollama cp distill-qwencoder-qwen3_1.7b:f16 iue42/distill-qwencoder-qwen3-1.7b:f16
+[2026-11-26 22:20:59] Upload attempt 1/3 for iue42/distill-qwencoder-qwen3-1.7b:f16...
+[2026-11-26 22:20:59] Executing: ollama push iue42/distill-qwencoder-qwen3-1.7b:f16
+[2026-11-26 22:25:49] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 22:25:52] SUCCESS: Verified iue42/distill-qwencoder-qwen3-1.7b:f16 is live on registry!
+[2026-11-26 22:25:52] 
+[24/42] Processing: distill-qwen25-qwen3_1.7b:f16 (3.21 GB) -> iue42/distill-qwen25-qwen3-1.7b:f16
+[2026-11-26 22:25:53] Creating local tag alias: ollama cp distill-qwen25-qwen3_1.7b:f16 iue42/distill-qwen25-qwen3-1.7b:f16
+[2026-11-26 22:25:53] Upload attempt 1/3 for iue42/distill-qwen25-qwen3-1.7b:f16...
+[2026-11-26 22:25:53] Executing: ollama push iue42/distill-qwen25-qwen3-1.7b:f16
+[2026-11-26 22:30:46] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 22:30:49] SUCCESS: Verified iue42/distill-qwen25-qwen3-1.7b:f16 is live on registry!
+[2026-11-26 22:30:49] 
+[25/42] Processing: distill-codellama-qwen35-4b:q8_0 (4.17 GB) -> iue42/distill-codellama-qwen35-4b:q8_0
+[2026-11-26 22:30:49] Creating local tag alias: ollama cp distill-codellama-qwen35-4b:q8_0 iue42/distill-codellama-qwen35-4b:q8_0
+[2026-11-26 22:30:50] Upload attempt 1/3 for iue42/distill-codellama-qwen35-4b:q8_0...
+[2026-11-26 22:30:50] Executing: ollama push iue42/distill-codellama-qwen35-4b:q8_0
+[2026-11-26 22:36:52] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 22:36:55] SUCCESS: Verified iue42/distill-codellama-qwen35-4b:q8_0 is live on registry!
+[2026-11-26 22:36:55] 
+[26/42] Processing: distill-mistral-qwen35-4b:q8_0 (4.17 GB) -> iue42/distill-mistral-qwen35-4b:q8_0
+[2026-11-26 22:36:56] Creating local tag alias: ollama cp distill-mistral-qwen35-4b:q8_0 iue42/distill-mistral-qwen35-4b:q8_0
+[2026-11-26 22:36:56] Upload attempt 1/3 for iue42/distill-mistral-qwen35-4b:q8_0...
+[2026-11-26 22:36:56] Executing: ollama push iue42/distill-mistral-qwen35-4b:q8_0
+[2026-11-26 22:42:57] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 22:43:01] SUCCESS: Verified iue42/distill-mistral-qwen35-4b:q8_0 is live on registry!
+[2026-11-26 22:43:01] 
+[27/42] Processing: distill-codegemma-qwen35-4b:q8_0 (4.17 GB) -> iue42/distill-codegemma-qwen35-4b:q8_0
+[2026-11-26 22:43:01] Creating local tag alias: ollama cp distill-codegemma-qwen35-4b:q8_0 iue42/distill-codegemma-qwen35-4b:q8_0
+[2026-11-26 22:43:01] Upload attempt 1/3 for iue42/distill-codegemma-qwen35-4b:q8_0...
+[2026-11-26 22:43:01] Executing: ollama push iue42/distill-codegemma-qwen35-4b:q8_0
+[2026-11-26 22:49:03] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 22:49:06] SUCCESS: Verified iue42/distill-codegemma-qwen35-4b:q8_0 is live on registry!
+[2026-11-26 22:49:06] 
+[28/42] Processing: distill-deepseek-qwen35-4b:q8_0 (4.17 GB) -> iue42/distill-deepseek-qwen35-4b:q8_0
+[2026-11-26 22:49:07] Creating local tag alias: ollama cp distill-deepseek-qwen35-4b:q8_0 iue42/distill-deepseek-qwen35-4b:q8_0
+[2026-11-26 22:49:07] Upload attempt 1/3 for iue42/distill-deepseek-qwen35-4b:q8_0...
+[2026-11-26 22:49:07] Executing: ollama push iue42/distill-deepseek-qwen35-4b:q8_0
+[2026-11-26 22:55:01] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 22:55:04] SUCCESS: Verified iue42/distill-deepseek-qwen35-4b:q8_0 is live on registry!
+[2026-11-26 22:55:04] 
+[29/42] Processing: distill-qwencoder-qwen35-4b:q8_0 (4.17 GB) -> iue42/distill-qwencoder-qwen35-4b:q8_0
+[2026-11-26 22:55:04] Creating local tag alias: ollama cp distill-qwencoder-qwen35-4b:q8_0 iue42/distill-qwencoder-qwen35-4b:q8_0
+[2026-11-26 22:55:05] Upload attempt 1/3 for iue42/distill-qwencoder-qwen35-4b:q8_0...
+[2026-11-26 22:55:05] Executing: ollama push iue42/distill-qwencoder-qwen35-4b:q8_0
+[2026-11-26 23:01:59] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 23:02:02] SUCCESS: Verified iue42/distill-qwencoder-qwen35-4b:q8_0 is live on registry!
+[2026-11-26 23:02:02] 
+[30/42] Processing: distill-qwen25-qwen35-4b:q8_0 (4.17 GB) -> iue42/distill-qwen25-qwen35-4b:q8_0
+[2026-11-26 23:02:03] Creating local tag alias: ollama cp distill-qwen25-qwen35-4b:q8_0 iue42/distill-qwen25-qwen35-4b:q8_0
+[2026-11-26 23:02:03] Upload attempt 1/3 for iue42/distill-qwen25-qwen35-4b:q8_0...
+[2026-11-26 23:02:03] Executing: ollama push iue42/distill-qwen25-qwen35-4b:q8_0
+[2026-11-26 23:09:11] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 23:09:15] SUCCESS: Verified iue42/distill-qwen25-qwen35-4b:q8_0 is live on registry!
+[2026-11-26 23:09:15] 
+[31/42] Processing: distill-codellama-falcon3_3b:f16 (6.02 GB) -> iue42/distill-codellama-falcon3-3b:f16
+[2026-11-26 23:09:15] Creating local tag alias: ollama cp distill-codellama-falcon3_3b:f16 iue42/distill-codellama-falcon3-3b:f16
+[2026-11-26 23:09:15] Upload attempt 1/3 for iue42/distill-codellama-falcon3-3b:f16...
+[2026-11-26 23:09:15] Executing: ollama push iue42/distill-codellama-falcon3-3b:f16
+[2026-11-26 23:17:40] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 23:17:44] SUCCESS: Verified iue42/distill-codellama-falcon3-3b:f16 is live on registry!
+[2026-11-26 23:17:44] 
+[32/42] Processing: distill-mistral-falcon3_3b:f16 (6.02 GB) -> iue42/distill-mistral-falcon3-3b:f16
+[2026-11-26 23:17:44] Creating local tag alias: ollama cp distill-mistral-falcon3_3b:f16 iue42/distill-mistral-falcon3-3b:f16
+[2026-11-26 23:17:44] Upload attempt 1/3 for iue42/distill-mistral-falcon3-3b:f16...
+[2026-11-26 23:17:44] Executing: ollama push iue42/distill-mistral-falcon3-3b:f16
+[2026-11-26 23:26:18] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 23:26:22] SUCCESS: Verified iue42/distill-mistral-falcon3-3b:f16 is live on registry!
+[2026-11-26 23:26:22] 
+[33/42] Processing: distill-codegemma-falcon3_3b:f16 (6.02 GB) -> iue42/distill-codegemma-falcon3-3b:f16
+[2026-11-26 23:26:22] Creating local tag alias: ollama cp distill-codegemma-falcon3_3b:f16 iue42/distill-codegemma-falcon3-3b:f16
+[2026-11-26 23:26:22] Upload attempt 1/3 for iue42/distill-codegemma-falcon3-3b:f16...
+[2026-11-26 23:26:22] Executing: ollama push iue42/distill-codegemma-falcon3-3b:f16
+[2026-11-26 23:35:55] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 23:35:58] SUCCESS: Verified iue42/distill-codegemma-falcon3-3b:f16 is live on registry!
+[2026-11-26 23:35:58] 
+[34/42] Processing: distill-deepseek-falcon3_3b:f16 (6.02 GB) -> iue42/distill-deepseek-falcon3-3b:f16
+[2026-11-26 23:35:58] Creating local tag alias: ollama cp distill-deepseek-falcon3_3b:f16 iue42/distill-deepseek-falcon3-3b:f16
+[2026-11-26 23:35:59] Upload attempt 1/3 for iue42/distill-deepseek-falcon3-3b:f16...
+[2026-11-26 23:35:59] Executing: ollama push iue42/distill-deepseek-falcon3-3b:f16
+[2026-11-26 23:47:03] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 23:47:06] SUCCESS: Verified iue42/distill-deepseek-falcon3-3b:f16 is live on registry!
+[2026-11-26 23:47:06] 
+[35/42] Processing: distill-qwencoder-falcon3_3b:f16 (6.02 GB) -> iue42/distill-qwencoder-falcon3-3b:f16
+[2026-11-26 23:47:06] Creating local tag alias: ollama cp distill-qwencoder-falcon3_3b:f16 iue42/distill-qwencoder-falcon3-3b:f16
+[2026-11-26 23:47:07] Upload attempt 1/3 for iue42/distill-qwencoder-falcon3-3b:f16...
+[2026-11-26 23:47:07] Executing: ollama push iue42/distill-qwencoder-falcon3-3b:f16
+[2026-11-26 23:56:42] Push completed with exit code 0. Verifying remote registry...
+[2026-11-26 23:56:46] SUCCESS: Verified iue42/distill-qwencoder-falcon3-3b:f16 is live on registry!
+[2026-11-26 23:56:46] 
+[36/42] Processing: distill-qwen25-falcon3_3b:f16 (6.02 GB) -> iue42/distill-qwen25-falcon3-3b:f16
+[2026-11-26 23:56:46] Creating local tag alias: ollama cp distill-qwen25-falcon3_3b:f16 iue42/distill-qwen25-falcon3-3b:f16
+[2026-11-26 23:56:46] Upload attempt 1/3 for iue42/distill-qwen25-falcon3-3b:f16...
+[2026-11-26 23:56:46] Executing: ollama push iue42/distill-qwen25-falcon3-3b:f16
+[2026-11-27 00:06:30] Push completed with exit code 0. Verifying remote registry...
+[2026-11-27 00:06:34] SUCCESS: Verified iue42/distill-qwen25-falcon3-3b:f16 is live on registry!
+[2026-11-27 00:06:34] 
+[37/42] Processing: distill-codellama-qwen35_4b:f16 (7.85 GB) -> iue42/distill-codellama-qwen35-4b:f16
+[2026-11-27 00:06:34] Creating local tag alias: ollama cp distill-codellama-qwen35_4b:f16 iue42/distill-codellama-qwen35-4b:f16
+[2026-11-27 00:06:34] Upload attempt 1/3 for iue42/distill-codellama-qwen35-4b:f16...
+[2026-11-27 00:06:34] Executing: ollama push iue42/distill-codellama-qwen35-4b:f16
+[2026-11-27 00:17:22] Push completed with exit code 0. Verifying remote registry...
+[2026-11-27 00:17:26] SUCCESS: Verified iue42/distill-codellama-qwen35-4b:f16 is live on registry!
+[2026-11-27 00:17:26] 
+[38/42] Processing: distill-mistral-qwen35_4b:f16 (7.85 GB) -> iue42/distill-mistral-qwen35-4b:f16
+[2026-11-27 00:17:26] Creating local tag alias: ollama cp distill-mistral-qwen35_4b:f16 iue42/distill-mistral-qwen35-4b:f16
+[2026-11-27 00:17:26] Upload attempt 1/3 for iue42/distill-mistral-qwen35-4b:f16...
+[2026-11-27 00:17:26] Executing: ollama push iue42/distill-mistral-qwen35-4b:f16
+[2026-11-27 00:27:53] Push completed with exit code 0. Verifying remote registry...
+[2026-11-27 00:27:57] SUCCESS: Verified iue42/distill-mistral-qwen35-4b:f16 is live on registry!
+[2026-11-27 00:27:57] 
+[39/42] Processing: distill-codegemma-qwen35_4b:f16 (7.85 GB) -> iue42/distill-codegemma-qwen35-4b:f16
+[2026-11-27 00:27:57] Creating local tag alias: ollama cp distill-codegemma-qwen35_4b:f16 iue42/distill-codegemma-qwen35-4b:f16
+[2026-11-27 00:27:57] Upload attempt 1/3 for iue42/distill-codegemma-qwen35-4b:f16...
+[2026-11-27 00:27:57] Executing: ollama push iue42/distill-codegemma-qwen35-4b:f16
+[2026-11-27 00:38:51] Push completed with exit code 0. Verifying remote registry...
+[2026-11-27 00:38:54] SUCCESS: Verified iue42/distill-codegemma-qwen35-4b:f16 is live on registry!
+[2026-11-27 00:38:54] 
+[40/42] Processing: distill-deepseek-qwen35_4b:f16 (7.85 GB) -> iue42/distill-deepseek-qwen35-4b:f16
+[2026-11-27 00:38:54] Creating local tag alias: ollama cp distill-deepseek-qwen35_4b:f16 iue42/distill-deepseek-qwen35-4b:f16
+[2026-11-27 00:38:55] Upload attempt 1/3 for iue42/distill-deepseek-qwen35-4b:f16...
+[2026-11-27 00:38:55] Executing: ollama push iue42/distill-deepseek-qwen35-4b:f16
+[2026-11-27 00:49:29] Push completed with exit code 0. Verifying remote registry...
+[2026-11-27 00:49:32] SUCCESS: Verified iue42/distill-deepseek-qwen35-4b:f16 is live on registry!
+[2026-11-27 00:49:32] 
+[41/42] Processing: distill-qwencoder-qwen35_4b:f16 (7.85 GB) -> iue42/distill-qwencoder-qwen35-4b:f16
+[2026-11-27 00:49:33] Creating local tag alias: ollama cp distill-qwencoder-qwen35_4b:f16 iue42/distill-qwencoder-qwen35-4b:f16
+[2026-11-27 00:49:33] Upload attempt 1/3 for iue42/distill-qwencoder-qwen35-4b:f16...
+[2026-11-27 00:49:33] Executing: ollama push iue42/distill-qwencoder-qwen35-4b:f16
+[2026-11-27 01:00:17] Push completed with exit code 0. Verifying remote registry...
+[2026-11-27 01:00:21] SUCCESS: Verified iue42/distill-qwencoder-qwen35-4b:f16 is live on registry!
+[2026-11-27 01:00:21] 
+[42/42] Processing: distill-qwen25-qwen35_4b:f16 (7.85 GB) -> iue42/distill-qwen25-qwen35-4b:f16
+[2026-11-27 01:00:21] Creating local tag alias: ollama cp distill-qwen25-qwen35_4b:f16 iue42/distill-qwen25-qwen35-4b:f16
+[2026-11-27 01:00:21] Upload attempt 1/3 for iue42/distill-qwen25-qwen35-4b:f16...
+[2026-11-27 01:00:21] Executing: ollama push iue42/distill-qwen25-qwen35-4b:f16
+[2026-11-27 01:12:54] Push completed with exit code 0. Verifying remote registry...
+[2026-11-27 01:12:57] SUCCESS: Verified iue42/distill-qwen25-qwen35-4b:f16 is live on registry!
+[2026-11-27 01:12:57] 
+=== Upload Pipeline Finished ===
+[2026-11-27 01:12:57] Total Models in Queue: 42
+[2026-11-27 01:12:57] Successful Uploads:   42
+[2026-11-27 01:12:57] Failed Uploads:       0
+[2026-11-27 01:12:57] Pending Models:       0
+[2026-11-27 01:12:57] Total Uploaded Size:  176.13 GB

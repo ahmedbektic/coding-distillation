@@ -1,0 +1,518 @@
+{
+  "teachers": [
+    "qwen2.5:7b-instruct-fp16",
+    "qwen2.5-coder:7b-instruct-fp16",
+    "deepseek-coder:6.7b-instruct-fp16",
+    "codegemma:7b-instruct-fp16",
+    "mistral:7b-instruct-v0.3-fp16",
+    "codellama:7b-instruct-fp16"
+  ],
+  "target_consensus": [
+    3,
+    4,
+    5
+  ],
+  "total_problems": 1000,
+  "consensus_counts": {
+    "0": 251,
+    "1": 100,
+    "2": 99,
+    "3": 133,
+    "4": 115,
+    "5": 119,
+    "6": 183
+  },
+  "consensus_percentages": {
+    "0": 25.1,
+    "1": 10.0,
+    "2": 9.9,
+    "3": 13.3,
+    "4": 11.5,
+    "5": 11.899999999999999,
+    "6": 18.3
+  },
+  "model_evaluated": {
+    "qwen2.5:7b-instruct-fp16": 1000,
+    "qwen2.5-coder:7b-instruct-fp16": 1000,
+    "deepseek-coder:6.7b-instruct-fp16": 1000,
+    "codegemma:7b-instruct-fp16": 1000,
+    "mistral:7b-instruct-v0.3-fp16": 1000,
+    "codellama:7b-instruct-fp16": 1000
+  },
+  "model_solves": {
+    "qwen2.5:7b-instruct-fp16": 606,
+    "qwen2.5-coder:7b-instruct-fp16": 606,
+    "deepseek-coder:6.7b-instruct-fp16": 558,
+    "codegemma:7b-instruct-fp16": 436,
+    "mistral:7b-instruct-v0.3-fp16": 339,
+    "codellama:7b-instruct-fp16": 305
+  },
+  "model_pass_rates": {
+    "qwen2.5:7b-instruct-fp16": 60.6,
+    "qwen2.5-coder:7b-instruct-fp16": 60.6,
+    "deepseek-coder:6.7b-instruct-fp16": 55.800000000000004,
+    "codegemma:7b-instruct-fp16": 43.6,
+    "mistral:7b-instruct-v0.3-fp16": 33.900000000000006,
+    "codellama:7b-instruct-fp16": 30.5
+  },
+  "problems_targeted_consensus_total": 367,
+  "problems_solved_by_3_or_4_total": 248,
+  "targeted_retry_counts": {
+    "qwen2.5:7b-instruct-fp16": 36,
+    "qwen2.5-coder:7b-instruct-fp16": 31,
+    "deepseek-coder:6.7b-instruct-fp16": 65,
+    "codegemma:7b-instruct-fp16": 139,
+    "mistral:7b-instruct-v0.3-fp16": 225,
+    "codellama:7b-instruct-fp16": 252
+  },
+  "difficulty_breakdown": {
+    "0": {
+      "EASY": 244,
+      "MEDIUM_HARD": 4,
+      "MEDIUM": 3
+    },
+    "1": {
+      "EASY": 100
+    },
+    "2": {
+      "EASY": 96,
+      "MEDIUM": 1,
+      "MEDIUM_HARD": 2
+    },
+    "3": {
+      "EASY": 133
+    },
+    "4": {
+      "EASY": 114,
+      "MEDIUM_HARD": 1
+    },
+    "5": {
+      "EASY": 119
+    },
+    "6": {
+      "EASY": 182,
+      "MEDIUM_HARD": 1
+    }
+  },
+  "source_breakdown": {
+    "0": {
+      "mbpp": 56,
+      "codewars": 195
+    },
+    "1": {
+      "mbpp": 27,
+      "codewars": 73
+    },
+    "2": {
+      "mbpp": 25,
+      "codewars": 74
+    },
+    "3": {
+      "mbpp": 35,
+      "codewars": 98
+    },
+    "4": {
+      "mbpp": 35,
+      "codewars": 80
+    },
+    "5": {
+      "mbpp": 52,
+      "codewars": 67
+    },
+    "6": {
+      "mbpp": 92,
+      "codewars": 91
+    }
+  },
+  "targeted_retry_sample": {
+    "qwen2.5:7b-instruct-fp16": [
+      {
+        "problem_id": "2a02115cbefdd66c8a0c614caf3acc0ea0895cf4d61f724ae0e81f4859d4e7e1",
+        "consensus_count": 3,
+        "solvers": [
+          "qwen2.5-coder:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16",
+          "codegemma:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "0e0c2ccbc483a01ee61035cb9d9c857d4022f50659aa3f58e0428d53ab0f7499",
+        "consensus_count": 3,
+        "solvers": [
+          "qwen2.5-coder:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16",
+          "mistral:7b-instruct-v0.3-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "1e5457ea92c02fcf5f9438bedf5b60d29a2fa13b1b62a7639e5c00fd3204d70c",
+        "consensus_count": 3,
+        "solvers": [
+          "qwen2.5-coder:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16",
+          "mistral:7b-instruct-v0.3-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "2d086fcc1b49c367d1970cbf61057850fada743155c26351666a15fe98eb24a0",
+        "consensus_count": 4,
+        "solvers": [
+          "qwen2.5-coder:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16",
+          "codegemma:7b-instruct-fp16",
+          "codellama:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "1f12bf3b50d76eae2bcd2db3034dc0b33b39fa5483b47071742a661d4467fa4e",
+        "consensus_count": 3,
+        "solvers": [
+          "codegemma:7b-instruct-fp16",
+          "mistral:7b-instruct-v0.3-fp16",
+          "codellama:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      }
+    ],
+    "qwen2.5-coder:7b-instruct-fp16": [
+      {
+        "problem_id": "d7991ded7918eb176d59960249dd24d98b045ee2ed44381b3d499f3f1eb27685",
+        "consensus_count": 5,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16",
+          "codegemma:7b-instruct-fp16",
+          "mistral:7b-instruct-v0.3-fp16",
+          "codellama:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "da991d5722677556e8fe0e96c99a4c7933b86f1345fe9ef4b6aca7e1c819febb",
+        "consensus_count": 5,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16",
+          "codegemma:7b-instruct-fp16",
+          "mistral:7b-instruct-v0.3-fp16",
+          "codellama:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "fb39b6ac49c53a7de8ddd12bed888c2774cb3e6e93eb01e25c81b0d2725e9130",
+        "consensus_count": 4,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16",
+          "codegemma:7b-instruct-fp16",
+          "mistral:7b-instruct-v0.3-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "0ec346c18d29abc590dc3ef081e8a1c700826d2ad575ee8543931ff18c8d26a0",
+        "consensus_count": 3,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16",
+          "codellama:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "82e7975d5929bd6d085f38c7f17fc5b0095b5b06cd057b0256c38f5f0d83865f",
+        "consensus_count": 3,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16",
+          "codegemma:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      }
+    ],
+    "deepseek-coder:6.7b-instruct-fp16": [
+      {
+        "problem_id": "417feaaf4f95dd2e33e65d7744f6116d0259a3b326f021adc492183773f1ce3b",
+        "consensus_count": 3,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "qwen2.5-coder:7b-instruct-fp16",
+          "codegemma:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "825392c1221d00f256f27d6afd460579cc10b48e25bc2b222c99809dbba70648",
+        "consensus_count": 3,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "qwen2.5-coder:7b-instruct-fp16",
+          "codegemma:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "64f28b807d6d258af728a4250abe7e9c6e99e5c53d0fe26fd1ee44bb5097c563",
+        "consensus_count": 4,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "qwen2.5-coder:7b-instruct-fp16",
+          "codegemma:7b-instruct-fp16",
+          "codellama:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "453f0c4d092c8895434d6a94e105e0e7cdac4721686f70be38fd08d014a24473",
+        "consensus_count": 3,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "qwen2.5-coder:7b-instruct-fp16",
+          "codegemma:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "8e439da7b3f1e8c2ccd5861d4f8bb5546028f524ea34748322d1eff143411814",
+        "consensus_count": 5,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "qwen2.5-coder:7b-instruct-fp16",
+          "codegemma:7b-instruct-fp16",
+          "mistral:7b-instruct-v0.3-fp16",
+          "codellama:7b-instruct-fp16"
+        ],
+        "current_status": "extraction_error",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      }
+    ],
+    "codegemma:7b-instruct-fp16": [
+      {
+        "problem_id": "5c557e6ebe7d0634d74db1e38ec061d0044351478ee77b34805862758051ef9d",
+        "consensus_count": 3,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "qwen2.5-coder:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "5565c53f0e6bf06b8d36bdb95e7b2569b78989dd319f8143c50c94cf9cea6df3",
+        "consensus_count": 5,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "qwen2.5-coder:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16",
+          "mistral:7b-instruct-v0.3-fp16",
+          "codellama:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "0e0c2ccbc483a01ee61035cb9d9c857d4022f50659aa3f58e0428d53ab0f7499",
+        "consensus_count": 3,
+        "solvers": [
+          "qwen2.5-coder:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16",
+          "mistral:7b-instruct-v0.3-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "0d2cb0c35d9da2928f5b544a54f347e552f79b1714ad470ed7bb521489b8f6fb",
+        "consensus_count": 4,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "qwen2.5-coder:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16",
+          "codellama:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "f808a60e5b81624c1a34aed044e648bd8381af72dbec7ed1fddc95bd27e100dc",
+        "consensus_count": 5,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "qwen2.5-coder:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16",
+          "mistral:7b-instruct-v0.3-fp16",
+          "codellama:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      }
+    ],
+    "mistral:7b-instruct-v0.3-fp16": [
+      {
+        "problem_id": "d091450eb50170434dc2d40835bbac4859b5a04bed150ba40ff40dcb67cd64f5",
+        "consensus_count": 4,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "qwen2.5-coder:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16",
+          "codegemma:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "5c557e6ebe7d0634d74db1e38ec061d0044351478ee77b34805862758051ef9d",
+        "consensus_count": 3,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "qwen2.5-coder:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "2a02115cbefdd66c8a0c614caf3acc0ea0895cf4d61f724ae0e81f4859d4e7e1",
+        "consensus_count": 3,
+        "solvers": [
+          "qwen2.5-coder:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16",
+          "codegemma:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "417feaaf4f95dd2e33e65d7744f6116d0259a3b326f021adc492183773f1ce3b",
+        "consensus_count": 3,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "qwen2.5-coder:7b-instruct-fp16",
+          "codegemma:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "0d2cb0c35d9da2928f5b544a54f347e552f79b1714ad470ed7bb521489b8f6fb",
+        "consensus_count": 4,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "qwen2.5-coder:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16",
+          "codellama:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      }
+    ],
+    "codellama:7b-instruct-fp16": [
+      {
+        "problem_id": "d091450eb50170434dc2d40835bbac4859b5a04bed150ba40ff40dcb67cd64f5",
+        "consensus_count": 4,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "qwen2.5-coder:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16",
+          "codegemma:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "5c557e6ebe7d0634d74db1e38ec061d0044351478ee77b34805862758051ef9d",
+        "consensus_count": 3,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "qwen2.5-coder:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16"
+        ],
+        "current_status": "incompatible_function_signature",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "2a02115cbefdd66c8a0c614caf3acc0ea0895cf4d61f724ae0e81f4859d4e7e1",
+        "consensus_count": 3,
+        "solvers": [
+          "qwen2.5-coder:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16",
+          "codegemma:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "0e0c2ccbc483a01ee61035cb9d9c857d4022f50659aa3f58e0428d53ab0f7499",
+        "consensus_count": 3,
+        "solvers": [
+          "qwen2.5-coder:7b-instruct-fp16",
+          "deepseek-coder:6.7b-instruct-fp16",
+          "mistral:7b-instruct-v0.3-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      },
+      {
+        "problem_id": "417feaaf4f95dd2e33e65d7744f6116d0259a3b326f021adc492183773f1ce3b",
+        "consensus_count": 3,
+        "solvers": [
+          "qwen2.5:7b-instruct-fp16",
+          "qwen2.5-coder:7b-instruct-fp16",
+          "codegemma:7b-instruct-fp16"
+        ],
+        "current_status": "wrong_answer",
+        "difficulty": "EASY",
+        "source": "mbpp"
+      }
+    ]
+  }
+}
